@@ -1,0 +1,6 @@
+.git
+pdf_artikel
+**/cache
+**/__pycache__
+.env
+.streamlit/secrets.toml

@@ -1,0 +1,10 @@
+services:
+  kositasi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "9025:5000"   # ganti 9025 sesuai nomor urutmu
+    environment:
+      - TZ=Asia/Jakarta

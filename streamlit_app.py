@@ -165,37 +165,62 @@ def halaman_jaringan(judul, folder, nama, kol_a, kol_b, bobot, warna, awal):
 
 def tentang():
     st.markdown("### Tentang aplikasi")
-    st.write("Aplikasi analisis bibliometrik berbasis graf untuk systematic literature review.")
+    st.write("Aplikasi analisis bibliometrik berbasis graf dan web mining.")
     st.write("- **Bibliographic Coupling:** dua artikel terhubung bila memakai referensi yang sama.")
     st.write("- **Co-Citation:** dua referensi terhubung bila dikutip bersama oleh satu artikel.")
+    st.write("- **PageRank:** peringkat website berdasarkan tautan hasil web crawling.")
     st.write("**Teknologi:** Python · Streamlit · NetworkX · Plotly · Pandas")
 
 
-# ---------- Navigasi ----------
-with st.sidebar:
-    st.markdown("## 🕸️ BIBLIO-GRAPH")
-    st.caption("Research network explorer")
-    st.markdown("---")
-    halaman = st.radio("NAVIGASI", ["Dashboard", "Bibliographic Coupling", "Co-Citation",
-                                    "Tentang Aplikasi"])
-    st.markdown("---")
-    st.markdown("**TOPIK PENELITIAN**")
-    st.caption(TOPIK)
-
-st.markdown("""
+# ---------- Halaman ----------
+def hero():
+    st.markdown("""
 <div class="hero"><small>BIBLIOMETRIC NETWORK ANALYSIS</small>
 <h1>Analisis Bibliometrik Berbasis Graf</h1>
 <p>Eksplorasi hubungan antarartikel dan referensi ilmiah melalui pendekatan jaringan bibliometrik.</p></div>
 """, unsafe_allow_html=True)
 
-if halaman == "Dashboard":
+
+def halaman_dashboard():
+    hero()
     dashboard()
-elif halaman == "Bibliographic Coupling":
+
+
+def halaman_coupling():
+    hero()
     halaman_jaringan("🔗 Bibliographic Coupling", "hasil_bibliographic_graph",
                      "bibliographic_coupling.csv", "Artikel 1", "Artikel 2",
                      "Referensi Sama", "#4169E1", 1)
-elif halaman == "Co-Citation":
+
+
+def halaman_kositasi():
+    hero()
     halaman_jaringan("📖 Co-Citation", "hasil_kositasi", "hubungan_kositasi.csv",
                      "Referensi 1", "Referensi 2", "Frekuensi Ko-sitasi", "#8B5CF6", 2)
-else:
+
+
+def halaman_tentang():
+    hero()
     tentang()
+
+
+# ---------- Navigasi (multi page, satu port) ----------
+menu = st.navigation({
+    "Bibliometrik": [
+        st.Page(halaman_dashboard, title="Dashboard", icon="📊", default=True),
+        st.Page(halaman_coupling, title="Bibliographic Coupling", icon="🔗", url_path="coupling"),
+        st.Page(halaman_kositasi, title="Co-Citation", icon="📖", url_path="kositasi"),
+    ],
+    "Web Mining": [
+        st.Page("web_mining/halaman_pagerank.py", title="PageRank", icon="🌐", url_path="pagerank"),
+    ],
+    "Info": [
+        st.Page(halaman_tentang, title="Tentang Aplikasi", icon="ℹ️", url_path="tentang"),
+    ],
+})
+with st.sidebar:
+    st.markdown("## 🕸️ BIBLIO-GRAPH")
+    st.caption("Research network explorer")
+    st.markdown("**TOPIK BIBLIOMETRIK**")
+    st.caption(TOPIK)
+menu.run()
