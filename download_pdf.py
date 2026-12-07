@@ -10,7 +10,7 @@ from urllib.parse import quote
 # PENGATURAN
 # =========================
 
-FILE_CSV = "hasil_slr/hasil_tanpa_duplikat.csv"
+FILE_CSV = "hasil_baru/hasil_tanpa_duplikat.csv"
 FOLDER_PDF = Path("pdf_artikel")
 
 # Ganti dengan email kamu

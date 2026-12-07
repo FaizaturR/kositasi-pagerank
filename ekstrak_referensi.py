@@ -5,7 +5,7 @@ import time
 from pathlib import Path
 from urllib.parse import quote
 
-FILE_INPUT = "hasil_slr/hasil_tanpa_duplikat.csv"
+FILE_INPUT = "hasil_baru/hasil_tanpa_duplikat.csv"
 
 FOLDER_OUTPUT = Path("hasil_ekstraksi")
 FOLDER_OUTPUT.mkdir(exist_ok=True)
