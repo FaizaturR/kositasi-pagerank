@@ -1,0 +1,362 @@
+TY  - JOUR
+TI  - Sentiment analysis of informal malay tweets with deep learning
+AU  - Ying O.J.
+PY  - 2020
+T2  - Iaes International Journal of Artificial Intelligence
+AB  - Twitter is an online microblogging and social-networking platform which allows users to write short messages called tweets. It has over 330 million registered users generating nearly 250 million tweets per day. As Malay is the national language in Malaysia, there is a significant number of users tweeting in Malay. Tweets have a maximum length of 140 characters which forces users to stay focused on the message they wish to disseminate. This characteristic makes tweets an interesting subject for sentiment analysis. Sentiment analysis is a natural language processing (NLP) task of classifying whether a tweet has a positive or negative sentiment. Tweets in Malay are chosen in this study as limited research has been done on this language. In this work, sentiment analysis applied to Malay tweets using the deep learning model. We achieved 77.59% accuracy which exceeds similar work done on Bahasa Indonesia.
+DO  - 10.11591/ijai.v9.i2.pp212-220
+SN  - 20894872
+DB  - Scopus
+AN  - 2-s2.0-85085107513
+ER  - 
+
+TY  - CONF
+TI  - Extraction Sentiment Analysis Using naive Bayes Algorithm and Reducing Noise Word applied in Indonesian Language
+AU  - Jaka Harjanta A.T.
+PY  - 2020
+T2  - Iop Conference Series Materials Science and Engineering
+AB  - Sentiment Analysis is now very important and very useful in machine learning technology where a contextual mining of text to identify and extract subjective information in the source, and in helping to understand social sentiment from comments In general, sentiment analysis can be classified into three broad categories namely sentiment positive and negative. One method of machine learning is the Deep Belief Network (DBN). DBN which is included in the Deep Learning method, is by stacking several algorithms with several extraction features that utilize all resources optimally. This research has two points. First, it aims to classify positive, negative, and neutral sentiments for the test data. The following experiments provide a system of sentiment analysis through the naive Bayes algorithm to calculate sentiment and to improve accuracy by reducing noise in words applied in Indonesian language. From this research, a good level of accuracy can be obtained for extending sentiment using 10-Cross Validation resulting in an accuracy rate of 78.33% with an increase of 6.66% for systems that do not use stopwords, which means reducting noise words and the use of the naïve bayes classification method can be used to determine analysis sentiment on Indonesian language text.
+DO  - 10.1088/1757-899x/835/1/012051
+SN  - 17578981
+DB  - Scopus
+AN  - 2-s2.0-85085640797
+ER  - 
+
+TY  - JOUR
+TI  - Opinion Triplet Extraction for Aspect-Based Sentiment Analysis Using Co-Extraction Approach
+AU  - Genadi R.A.
+PY  - 2022
+T2  - Journal of Information and Communication Technology
+AB  - In aspect-based sentiment analysis, tasks are diverse and consist of aspect term extraction, aspect categorization, opinion term extraction, sentiment polarity classification, and relation extractions of aspect and opinion terms. These tasks are generally carried out sequentially using more than one model. However, this approach is inefficient and likely to reduce the model’s performance due to cumulative errors in previous processes. The co-extraction approach with Dual crOss-sharEd RNN (DOER) and span-based multitask acquired better performance than the pipelined approaches in English review data. Therefore, this research focuses on adapting the co-extraction approach where the extraction of aspect terms, opinion terms, and sentiment polarity are conducted simultaneously from review texts. The co-extraction approach was adapted by modifying the original frameworks to perform unhandled subtask to get the opinion triplet. Furthermore, the output layer on these frameworks was modified and trained using a collection of Indonesian-language hotel reviews. The adaptation was conducted by testing the output layer topology for aspect and opinion term extraction as well as variations in the type of recurrent neural network cells and model hyperparameters used, and then analysing the results to obtain a conclusion. The two proposed frameworks were able to carry out opinion triplet extraction and achieve decent performance. The DOER framework achieves better performance than the baselines on aspect and opinion term extraction tasks.
+DO  - 10.32890/jict2022.21.2.5
+SN  - 1675414X
+DB  - Scopus
+AN  - 2-s2.0-85128821588
+ER  - 
+
+TY  - JOUR
+TI  - Sentiment Analysis of Honkai: Star Rail Indonesian Language Reviews on Google Play Store Using Bidirectional Encoder Representations from Transformers Method
+AU  - Ramadhan Z.F.
+PY  - 2023
+T2  - International Journal of Engineering Science and Information Technology
+AB  - Online games are a type of entertainment that is done by humans to have fun and forget all the problems in everyday life. Honkai: Star Rail is a new online game application owned by miHoYo which is currently popular and widely downloaded on the Google Play Store. Reviews on the Honkai: Star Rail app are increasing over time so this makes it difficult for app developers to know past user reviews on their apps. Therefore, the author conducted a study to analyze sentiment towards Honkai: Star Rail application reviews in Indonesian on the Google Play Store using the Bidirectional Encoder Representations from Transformers (BERT) method to determine user sentiment towards the Honkai: Star Rail application and then processed further so that it becomes a record for developers, users, and prospective users of the Honkai: Star Rail application. This study uses Indonesian language review data from users of the Honkai: Star Rail application found on the Google Play Store website as many as 6000 reviews. The BERT method applied in this study consisted of data collection, dataset labeling, data preprocessing, dataset splitting, modeling, model training, and evaluation. Based on the evaluation results that have been carried out on the test data, 97 data are true positive with 27 data are false positive, 4 data are true neutral with 47 data are false neutral, and 381 data are true negative with 37 data are false negative. So, it can be concluded that the model still has difficulty predicting reviews with neutral sentiment but is good enough at predicting reviews with positive and negative sentiment. In addition, the accuracy of the model is 81% with a precision of 63% for positive sentiment reviews, 36% for neutral sentiment reviews, and 89% for negative sentiment reviews.
+DO  - 10.52088/ijesty.v3i3.462
+SN  - 27752674
+DB  - Scopus
+AN  - 2-s2.0-105008127386
+ER  - 
+
+TY  - CONF
+TI  - Deep learning for Twitter sentiment analysis about the pros and cons of Covid-19 vaccines in Indonesia
+AU  - Kristiyanti D.A.
+PY  - 2023
+T2  - Aip Conference Proceedings
+AB  - The pros and cons of implementing the coronavirus disease vaccination in Indonesia could be taken into account because they sprung up remarkably and virally in social media like Twitter. Both of the pros and cons expressed on social media deserved to be analyzed by the researchers as a consideration of making government policy and to ensure that the policy was feasible to use. The technique that could be applied and combined to sentiment analysis was a word matching approach based on a lexicon dictionary (Lexicon-Based Approach). The stages of research carried out with Data Collection, Pre-processing, The Used Model, Experiment, and Model Assessment, as well as evaluation and validation of the results. The researchers crawled 1000 Indonesian language tweets data on the pros and cons of implementing Covid-19 vaccination using the R programming language with the keyword #vaksincorona and carried out a Text Cleaning Process. Then, it brought about the distribution of 472 training data and 528 testing data. Pre-processing was facilitated by Case Folding, Stemming, Tokenizing, and Stopword Removal. Using the Deep Learning Model, this study produced text classification in the positive and negative sentiments of pro and contra opinions. Based on the accuracy of the Deep Learning Model, the Confusion Matrix, and ROC Curve, the results showed that the accuracy value of the Deep Learning model was 88,83% and the AUC value was 0,955. © 2023 Author(s).
+DO  - 10.1063/5.0128686
+SN  - 0094243X
+DB  - Scopus
+AN  - 2-s2.0-85160230321
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis Regarding the Name of 'Nusantara' in Indonesia's New Capital City Using Convolutional Neural Network
+AU  - Utama F.R.
+PY  - 2023
+T2  - 2023 IEEE 9th International Conference on Computing Engineering and Design Icced 2023
+AB  - The decision of the government of the Republic of Indonesia to move the national capital from the Special Region of Jakarta to East Kalimantan became a hot topic of conversation among the people. Various capital city names have sprung up, including “Nusantara.” By applying Natural Language Processing (NLP) technology, this study aims to analyze public sentiment toward naming the new capital city of the Republic of Indonesia as “Nusantara.” This research uses the Cross Industry Standard Process for Data Mining (CRIS-PDM) method for its development and the Convolutional Neural Network (CNN) algorithm for sentiment classification. The data used in this study amounted to 4,344 Indonesian language text data, which would then be used for the preprocessing stage, followed by the vectorization stage using FastText and classified using CNN. The results show that the CNN algorithm has a sentiment classification accuracy value of 90%. Based on the results of an in-depth analysis, the number of positive sentiments was greater, with a total of 1,566, compared to a negative sentiment which amounted to 1,459 and a neutral sentiment which amounted to 1,319. The results of this sentiment analysis show that most Indonesian people can accept the name “Nusantara” as the new capital of the Republic of Indonesia.
+DO  - 10.1109/icced60214.2023.10425579
+DB  - Scopus
+AN  - 2-s2.0-85186710680
+ER  - 
+
+TY  - JOUR
+TI  - Sentiment Analysis towards Cryptocurrency and NFT in Bahasa Indonesia for Twitter Large Amount Data Using BERT
+AU  - Widianto M.H.
+PY  - 2023
+T2  - International Journal of Intelligent Systems and Applications in Engineering
+SN  - 21476799
+DB  - Scopus
+AN  - 2-s2.0-85160393519
+ER  - 
+
+TY  - CONF
+TI  - Leveraging IndoBERT and Google NLP for Learning Evaluation Tool
+AU  - Nugroho R.P.
+PY  - 2024
+T2  - Proceedings International Conference on Education and Technology ICET
+AB  - Student feedback is a rich source of information. However, with so much feedback, a practical system is needed to provide a quick analysis of students' perceptions of their experiences. IndoBERT and Google NLP are models that can perform sentiment analysis on Indonesian language messages. There is a comparison between the two models with a dataset of feedback provided by higher education students to determine their ability to be used in a higher education context. There is a striking difference in neutral and negative sentiment between the two models, while positive sentiment produces consistent results. In general, the accuracy and precision of both models are very good, above 70 percent. The classification performance on each sentiment is also consistent but produces low recall and precision on negative and neutral sentiment.
+DO  - 10.1109/icet64717.2024.10778447
+SN  - 27704807
+DB  - Scopus
+AN  - 2-s2.0-85214702863
+ER  - 
+
+TY  - JOUR
+TI  - Sentiment Classification on Indodax Using Term Frequency, FastText, and Neural Attention Models
+AU  - Hartama D.
+PY  - 2025
+T2  - Jurnal Resti
+AB  - The rapid growth of mobile-based investment platforms such as Indodax has triggered a surge in user-generated reviews that reflect public perception and sentiment. This study aimed to develop and evaluate sentiment classification models that can accurately classify Indonesian user reviews on the Indodax app into negative, neutral, and positive sentiments. A dataset of 11,000 reviews was collected via web scraping from the Google Play Store. Reviews were preprocessed, labeled using a lexicon-based unsupervised method, and balanced using oversampling. Two models were built: a Bidirectional LSTM (BiLSTM) with attention mechanism using FastText embeddings, and a Feedforward Neural Network (FFNN) using a hybrid feature vector combining TF-IDF and FastText. The evaluation was performed using accuracy, classification report, confusion matrix, and PCA visualization. The FFNN model outperformed the BiLSTM-Attention model with an accuracy of 97.07% compared to 96.00%. Both models demonstrated strong performance in classifying three sentiment classes, though the FFNN showed better separation in PCA space and higher macro-average metrics. This study demonstrates the effectiveness of combining statistical and semantic feature representations for sentiment classification in Indonesian text. The proposed approach is particularly valuable for low-resource languages and informal user-generated content.
+DO  - 10.29207/resti.v9i5.6871
+SN  - 25800760
+DB  - Scopus
+AN  - 2-s2.0-105022280120
+ER  - 
+
+TY  - JOUR
+TI  - SENTIMENT ANALYSIS OF EMOJI AND LATINIZED ARABIC IN INDONESIAN YOUTUBE COMMENTS: A LABERT-LSTM MODEL
+AU  - Hidayat M.N.F.
+PY  - 2025
+T2  - Journal of Applied Engineering and Technological Science
+AB  - This study addresses the challenges of sentiment analysis on Indonesian-language YouTube comments, which are complex due to the use of dialects, slang words, emojis, and Latinized Arabic text. The proposed LABERT-LSTM model integrates BERT for deep feature extraction and Bi-LSTM to capture word sequence context effectively. The dataset comprises 24,593 YouTube comments from five renowned Islamic preachers discussing the topic of “tahlilan”. After data preprocessing, the model was evaluated using accuracy, precision, recall, and F1-score metrics. The results demonstrate that LABERT-LSTM achieved an accuracy of 0.95756, precision of 0.94014, recall of 0.91815, and an F1-score of 0.92868, outperforming standalone BERT and Bi-LSTM models by reducing misclassification and improving predictions for negative, positive, and neutral sentiment classes. Future research recommendations include expanding the dataset to other social media platforms, adopting advanced NLP techniques, conducting studies in other languages, and optimizing the model for enhanced performance and computational efficiency.
+DO  - 10.37385/jaets.v6i2.7000
+SN  - 27156087
+DB  - Scopus
+AN  - 2-s2.0-105008230173
+ER  - 
+
+TY  - JOUR
+TI  - Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in Indonesian Travel User-Generated Content
+AU  - Perwira R.I.
+PY  - 2025
+T2  - Journal of Information Systems Engineering and Business Intelligence
+AB  - Background: Aspect-based sentiment analysis (ABSA) is essential in extracting meaningful insights from user-generated content (UGC) in various domains. In tourism, UGC such as Google Reviews offers essential feedback, but the challenges associated with processing in Indonesian language, including the unique linguistic characteristics, pose difficulties for automatic sentiment, and aspect detection. Recent advancements in transformer-based models, such as BERT, have shown great potential in addressing these challenges by providing context-aware embeddings. Objective: This research aimed to fine-tune IndoBERT, a pre-trained Indonesian language model, to perform information extraction and key aspect detection from tourism-related UGC. The objective was to identify critical aspects of tourism reviews and classify their sentiments. Methods: A dataset of 20,000 Google Reviews, focusing on 20 tourism destinations in DI Yogyakarta and Jawa Tengah, was collected and preprocessed. Multiple fine-tuning experiments were conducted, using a layer-freezing method by adjusting only the top layers of IndoBERT, while freezing others to determine the optimal configuration. The model's performance was evaluated based on validation loss, precision, recall, and F1-score in aspect detection and overall sentiment classification accuracy. Results: The best-performing configuration involved freezing the last six layers and fine-tuning the top six layers of IndoBERT, yielding a validation loss of 0.324. The model achieved precision scores between 0.85 and 0.89 in aspect detection and an overall sentiment classification accuracy of 0.84. Error analysis revealed challenges in distinguishing neutral and negative sentiments and in handling reviews with multiple aspects or mixed sentiments. Conclusion: The fine-tuned IndoBERT model effectively extracted key tourism aspects and classified sentiments from Indonesian UGC. While the model performed well in detecting strong sentiments, improvements are needed to handle neutral and mixed sentiments better. Future work will explore sentiment intensity analysis and aspect segmentation methods to enhance the model's performance. Keywords: Aspect-Based Sentiment Analysis, Fine-tuning, IndoBERT, Sentiment Classification, Tourism Reviews, User-Generated Content
+DO  - 10.20473/jisebi.11.1.30-40
+SN  - 25986333
+DB  - Scopus
+AN  - 2-s2.0-105001868603
+ER  - 
+
+TY  - CONF
+TI  - Analyzing Twitter Sentiment on Stock Using the Bidirectional Encoder Representations (BERT) Based on the Transformer Model
+AU  - Putri R.A.
+PY  - 2025
+T2  - 2025 29th International Conference on Information Technology IT 2025
+AB  - This study explores sentiment analysis on Indonesian social media data related to stock investments, focused on GOTO stocks. Using the Knowledge Discovery in Database (KDD) methodology, data was collected from the social media platform X (formerly Twitter) during the period from January 2023 to December 2024, preprocessed, and manually labeled into positive, neutral, and negative categories. A deep learning model, Bidirectional Encoder Representations from Transformers (BERT), was employed to analyze the data. The model demonstrated strong performance, achieving a weighted average precision, recall, and F1-score of 0.95 on the test set, with precision scores of 0.99 for positive sentiments and recall scores of 0.97 for neutral sentiments. However, the F1-score for negative sentiments was comparatively lower at 0.87, indicating an area for improvement. These results highlight the effectiveness of sentiment analysis for monitoring stock market trends and public opinion. However, the study is limited by its reliance on data from a single platform (Twitter) and the relatively small dataset size. Future research should incorporate data from multiple platforms, such as Instagram and Facebook, and explore alternative models alongside BERT to enhance performance and generalizability.
+DO  - 10.1109/it64745.2025.10930290
+DB  - Scopus
+AN  - 2-s2.0-105001862962
+ER  - 
+
+TY  - CONF
+TI  - Leveraging IndoBERT-BiLSTM for Sentiment Analysis in Digital Reviews: A Strategic Approach to Service Quality Improvement in Baylink Services at Bank Meratera
+AU  - Anisah A.
+PY  - 2025
+T2  - 2025 10th International Conference on Informatics and Computing Icic 2025
+AB  - Digitalization has driven significant transformation in Indonesia's banking sector, one of which is through branchless banking innovations such as Baylink, launched by Bank Meratera. However, the success of this program heavily relies on the quality of agent services, which are frequently the subject of user complaints, including transaction delays, data input errors, and application-related technical issues. This study aims to analyze negative perceptions of Baylink agent services by conducting sentiment analysis on 5.,435 user reviews collected from social media platforms and the Google Play Store over the 2020–2024 period. The analysis employs a hybrid deep learning approach, combining IndoBERT (for contextual understanding of informal Indonesian text) and Bidirectional LSTM (for sequential modelling). Sentiment labels were generated using self-supervised learning augmented by a sentiment lexicon. Model performance was evaluated using 10-fold cross validation and key metrics including accuracy (89%), precision (91%), recall (91%)., and F1-score (91%) for negative sentiments. Results indicate that negative perceptions-comprising 59.45% of the dataset-were principally associated with transaction failures., application instability., and insufficient agent support. These findings underscore the urgent necessity to enhance agent training, strengthen transaction monitoring systems, and optimize application infrastructure. The study offers both a methodological contribution to Indonesian-language sentiment analysis and practical recommendations for enhancing digital banking services, particularly in financial inclusion context.
+DO  - 10.1109/icic68054.2025.11309548
+DB  - Scopus
+AN  - 2-s2.0-105032069365
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis of Indonesian Hashtag #kaburajadulu Using CNN
+AU  - Fahrezy A.R.
+PY  - 2025
+T2  - Proceedings 2025 International Conference on Information Technology and Computing Icitcom 2025
+AB  - The hashtag #kaburajadulu has recently gained significant traction in Indonesia’s digital discourse, reflecting a growing public sentiment of disillusionment with domestic conditions and aspirations to pursue better opportunities abroad. This phenomenon, amplified through social media platforms, provides valuable insight into broader societal concerns, including economic hardship, employment challenges, access to education, public services, and declining institutional trust. To investigate these sentiments, this study analyzes user responses in the comment section of a BBC News Indonesia YouTube video using a Convolutional Neural Network (CNN). Given the substantial class imbalance in the dataset, particularly within the neutral sentiment category, this study incorporates class weighting and dual dropout layers, along with the application of the Synthetic Minority Oversampling Technique (SMOTE), to improve model generalization and mitigate overfitting. The performance of the proposed model is compared with previous research utilizing a CNN-LSTM architecture, which achieved an accuracy of 79.91%. Experimental results indicate that the CNN model integrated with SMOTE achieved a notable improvement in classification performance, reaching an accuracy of 82.80%. Precision, recall, and F1-score metrics also showed consistent enhancement compared to the baseline CNN model without SMOTE. These findings suggest that SMOTE-based oversampling is effective in addressing class imbalance and significantly improves the performance of deep learning models in sentiment analysis tasks.
+DO  - 10.1109/icitcom66635.2025.11265040
+DB  - Scopus
+AN  - 2-s2.0-105031455566
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis on 2024 Regional Elections using Hybrid CNN-SVM with Semantic Features and Word2Vec
+AU  - Andinny S.P.
+PY  - 2025
+T2  - Icadeis 2025 2025 International Conference on Advancement in Data Science E Learning and Information System Integrating Data Science and Information System Proceeding
+AB  - Regional Head Election is a political agenda held every five years. Everyone has their point of view on assessing the candidates. These political conversations often appear on platform X, a social media to exchange information, responses, comments, and even emotions. These public expressions can be classified into positive, negative, and neutral sentiments. This political phenomenon is the object of research to understand a hybrid deep learning model that combines Convolutional Neural Network (CNN) and Support Vector Machine (SVM), enhanced with TF-IDF extraction features, IndoBERT semantics to understand the deeper context of Indonesian text and Word2Vec that represents words in the form of vectors with similar meanings against testing on three corpus X, IndoNews, and X+IndoNews. This research analyzes the perspectives of Indonesian social media users surrounding the 2024 Regional Elections using 60,000 Indonesian tweets collected with keywords related to the 2024 Regional Elections from the X platform and a similarity corpus of 124,925 from the IndoNews collection. This study uses CNN to extract spatial patterns from textual data, while SVM serves as a classification model for sentiment prediction. The test results show the highest accuracy of 81.67%, with an improvement of +1.83% compared to the CNN baseline and +3.51% compared to the SVM baseline. The completion of sentiment analysis using the hybrid model and features applied in this research successfully detects public opinion for candidates, campaign teams, media, or survey institutions to understand the dynamics of voters surrounding the 2024 Regional Elections.
+DO  - 10.1109/icadeis65852.2025.10933385
+DB  - Scopus
+AN  - 2-s2.0-105002275789
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis of TikTok User Comments on QRIS Adoption in Indonesia Using IndoBERT
+AU  - Supriyadi E.
+PY  - 2025
+T2  - Procedia Computer Science
+AB  - This study investigates public sentiment toward the Quick Response Code Indonesian Standard (QRIS) adoption by analyzing TikTok user comments using an IndoBERT-based classifier. Leveraging a real-world dataset of 1,128 comments scraped from a representative QRIS-related TikTok video, we applied minimal preprocessing before classifying sentiments into positive, neutral, and negative categories. Model validation on a manually annotated subset of 12 sentences yielded strong precision, recall, and F1 performance for positive and negative classes. Stability and robustness tests confirmed the classifier’s consistency across variations common in Indonesian social media discourse. Our large-scale analysis reveals that 50.9 percent of comments expressed positive attitudes toward QRIS, 17.9 percent were neutral, and 31.2 percent were negative. A qualitative review identified drivers of positive sentiment, such as convenience and international acceptance, as well as barriers reflected in negative comments like transaction failures and security concerns. These insights highlight the vital role of sentiment analysis in guiding policy and user education to improve QRIS uptake. By demonstrating IndoBERT’s effectiveness in a social media context, this work advances natural language processing for Indonesian and offers actionable guidance for stakeholders seeking to accelerate digital payment adoption nationwide.
+DO  - 10.1016/j.procs.2025.08.265
+SN  - 18770509
+DB  - Scopus
+AN  - 2-s2.0-105023984704
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Indonesian YouTube Comments on Electric and Hybrid Vehicles Using IndoBERT and IndoRoBERTa
+AU  - Canavara G.A.
+PY  - 2025
+T2  - 2025 1st International Conference on Data Science and Geoinformatics Icdsg 2025
+AB  - The global shift toward sustainable mobility has increased the adoption of Electric Vehicles (EVs) and Hybrid Vehicles (HVs) as alternatives to conventional fuel-based cars. In Indonesia, the government promotes this transition through tax incentives, purchase subsidies, and the expansion of charging infrastructure. Yet, public adoption remains limited due to concerns about cost, battery durability, and charging accessibility. This study applies Aspect-Based Sentiment Analysis (ABSA) using IndoBERT and IndoRoBERTa to analyze 37,407 Indonesian YouTube comments discussing EVs and HVs. After preprocessing and annotation, comments were categorized into predefined aspects—Performance and Driving, Cost and Economic Value, Features and Design, Battery and Charging System for EVs, and Hybrid System Component for HVs-and assigned a sentiment polarity label. Both models were fine-tuned and assessed using macro-averaged Precision, Recall, and F1-Score. IndoRoBERTa achieved the best performance, obtaining an F1-Score of 0.3319 on the HV dataset, indicating a stronger ability to interpret informal Indonesian expressions. Overall, comments about HVs reflected a higher proportion of positive sentiment (73.28%) than EVs (66.69%). Toyota and Honda were the most frequently mentioned hybrid brands, while Wuling and Hyundai dominated EV discussions. These results suggest that Indonesian users perceive hybrid vehicles as more practical and economically accessible. This study advances Indonesian-language ABSA research and provides insights to support policymakers and the automotive sector in strengthening sustainable mobility strategies.
+DO  - 10.1109/icdsg67714.2025.11381348
+DB  - Scopus
+AN  - 2-s2.0-105038051258
+ER  - 
+
+TY  - CONF
+TI  - Evaluating CNN-BiLSTM for Sentiment Classification in Indonesian App Reviews: The Role of Label Granularity and Lexicon Features
+AU  - Sari W.K.
+PY  - 2025
+T2  - Eecsi 2025 Proceedings 2025 12th International Conference on Electrical Engineering Computer Science and Informatics
+AB  - This study explores the effectiveness of a CNN-BiLSTM model for sentiment classification on Indonesian-language app reviews. Using a dataset of over 225,000 Gojek user reviews, two label configurations were evaluated: 2-label (positive vs. non-positive) and 3-label (positive, neutral, negative), with and without lexicon-based features. A simple Indonesian sentiment lexicon was employed to extract additional features, which were then integrated into the model alongside neural features. The 2-label classification with lexicon achieved the highest accuracy of 92.18%, while the 3-label setting also showed improvement with lexicon integration, particularly in recognizing neutral sentiment. Although the overall accuracy gain was moderate, lexicon-based features enhanced class-wise balance and recall for underrepresented labels. Class imbalance remained a challenge, especially in the 3-label configuration. These findings suggest that combining neural networks with lightweight lexical features can improve model sensitivity and fairness, particularly in imbalanced datasets. Future research may explore transformer-based models, attention mechanisms, or data augmentation to further enhance performance in fine-grained sentiment tasks.
+DO  - 10.1109/eecsi67060.2025.11290331
+DB  - Scopus
+AN  - 2-s2.0-105031764495
+ER  - 
+
+TY  - CONF
+TI  - A Comparison of Computational Approaches for Sentiment Analysis on Public Opinions About Education in Indonesia
+AU  - Fitriyani V.
+PY  - 2025
+T2  - Proceedings of the 2025 IEEE International Conference on Industry 4 0 Artificial Intelligence and Communications Technology Iaict 2025
+AB  - This study investigates sentiment analysis of education-related tweets in Indonesia. The dataset comprises 484 manually labelled tweets, exhibiting a significant class imbalance, with 65.5% negative, 29.1% neutral, and only 5.4% positive sentiments. Term Frequency-Inverse Document Frequency (TF-IDF) and Word2Vec were evaluated in combination with Support Vector Machine (SVM), Naive Bayes, and Long-Short Term Memory (LSTM) models. Experimental results demonstrated that the optimized SVM with linear kernel and TF-IDF vectorization achieved the highest accuracy of 80% and achieved an MCC score of 0.56, while Naive Bayes reached 75% after hyperparameter tuning, LSTM models showed consistent but lower performance at 66% accuracy across both vectorization methods. The study reveals the effectiveness of traditional machine learning approaches, particularly SVM with TF-IDF vectorization, for sentiment analysis of Indonesian educational tweets, while also highlighting challenges posed by class imbalance in the dataset. These findings contribute to advancing sentiment analysis approaches for Indonesian language social media data, especially in the educational domain.
+DO  - 10.1109/iaict65714.2025.11100431
+DB  - Scopus
+AN  - 2-s2.0-105014319846
+ER  - 
+
+TY  - CONF
+TI  - Mitigating Technostress in Indonesian Maternity Application: An Evaluation Using the PyABSA Framework for Aspect-Based Sentiment Analysis
+AU  - Radya D.
+PY  - 2025
+T2  - 2025 International Conference on Data Science and Its Applications Icodsa 2025
+AB  - Access to maternal healthcare in Indonesia faces challenges due to the country's vast and varied geography. Telemedicine offers a promising solution, particularly for underserved regions but its implementation is not yet optimized, which may lead to technostress. Technostress, in this context, refers to the strain experienced by users due to inability to adapt to digital healthcare platforms. This is the first PyABSA study on maternity health applications in Indonesia, applying Aspect-Based Sentiment Analysis to analyze over 30,000 user reviews of Indonesian maternity telemedicine apps. The goal is to extract insights from user feedback and identify specific pain points for future development. The research combines preprocessing techniques tailored for the Indonesian language, benchmarks PyABSA models that utilize the FAST_LCF_BERT with DeBERTav3 embeddings, and applies topic modeling to aspects with high share of negative reviews. The proposed model achieved a F1-score of 87.21% for Aspect Term Extraction (ATE), and a test accuracy of 94.29% and an F1-score of 80.39% for Aspect Polarity Classification (APC). The findings reveal a critical need for enhancement in the aspects of "Marketing & Notification," "Performance," and "Engagement.". This study contributes to the growing research on the user-centered evaluation of telehealth services, particularly in local-language and domain-specific contexts, providing data-driven recommendations to improve digital healthcare access and user satisfaction in Indonesia.
+DO  - 10.1109/icodsa67155.2025.11157354
+DB  - Scopus
+AN  - 2-s2.0-105018070028
+ER  - 
+
+TY  - CONF
+TI  - Real-Time Comment Sentiment Velocity as Early Sales Predictor: IndoBERT-Based Analysis of Indonesian E-Commerce Marketplace Reviews
+AU  - Rajagukguk S.A.
+PY  - 2025
+T2  - Proceeding 2025 IEEE 11th Information Technology International Seminar Itis 2025
+AB  - This study introduces a novel early warning system for predicting sales trends in Indonesian e-commerce marketplaces through real-time sentiment velocity analysis of customer comments. Traditional sales prediction models rely on historical transaction data and rating updates, which often lag behind actual market sentiment. We developed a predictive framework utilizing IndoBERT for Indonesian language sentiment analysis, combined with sentiment velocity calculations to detect rapid changes in customer opinion before they reflect in sales metrics. Our methodology analyzed realtime comment streams from major Indonesian marketplaces, calculating sentiment change rates and implementing gradient boosting for predictive modeling. Results demonstrate that negative sentiment velocity exceeding 0.3 predicts sales decline 4.3 days earlier than traditional metrics, with the model achieving 77% prediction accuracy. Additionally, seller responses within 2 hours mitigate 45% of potential sales damage, while review helpfulness ratio amplifies sentiment impact by $2.7 x$. This research contributes to marketing intelligence and technology management by providing an actionable framework for proactive e-commerce sales management, enabling sellers to respond to market sentiment shifts before they manifest in sales performance.
+DO  - 10.1109/itis67966.2025.11309075
+DB  - Scopus
+AN  - 2-s2.0-105032361238
+ER  - 
+
+TY  - JOUR
+TI  - Classifcation of Social Media Posts X For Mental Health Symptoms Identification Using NLP Techniques and Transformers
+AU  - Wicaksono A.D.A.
+PY  - 2026
+T2  - Journal of Computer Science
+AB  - The increasing use of social media has enabled large-scale analysis of user-generated content to monitor mental health trends. This study focuses on sentiment prediction of mental health-related posts on platform X using transformer-based models, specifically IndoBERT, DistilBERT, and IndoRoBERTa. The goal is to evaluate the effectiveness of these models in classifying social media posts into positive, negative, and neutral sentiment categories. The research involves data preprocessing, feature extraction using contextual embedding, and sentiment classification. IndoBERT, as a full-sized transformer model, provides high accuracy but requires significant computational resources. DistilBERT, a lightweight version of BERT, offers a more efficient alternative while maintaining competitive performance. Meanwhile, IndoRoBERTa, an optimized variation of RoBERTa for the Indonesian language, enhances contextual understanding for improved classification. The experimental results demonstrate that IndoRoBERTa achieves the highest accuracy at 95.00%, outperforming IndoBERT (93.50%) and DistilBERT (91.67%), while DistilBERT provides a faster inference time with only a slight reduction in performance. These findings suggest that transformer-based models can effectively analyze sentiment in mental health-related social media posts, offering insights into emotional patterns that could support early mental health monitoring.
+DO  - 10.3844/jcssp.2026.244.259
+SN  - 15493636
+DB  - Scopus
+AN  - 2-s2.0-105032430571
+ER  - 
+
+TY  - CONF
+TI  - Public Voices on Skincare: Sentiment Classification of Skintific Moisturizer Using Female Daily Scraped Reviews
+AU  - Adira P.M.
+PY  - 2026
+T2  - Proceedings of the 2026 IEEE International Conference on Industry 4 0 Artificial Intelligence and Communications Technology Iaict 2026
+AB  - Online user reviews provide insights into consumer perceptions of cosmetic products and can be analyzed through sentiment classification. This study investigates sentiment classification on Skintific Moisturizer reviews collected from the Female Daily platform. A total of 1,632 Indonesian-language reviews were labeled into positive and negative sentiment classes based on rating values. Data preprocessing included text normalization, noise removal, stemming, tokenization, and label encoding. Exploratory analysis showed that the dataset was dominated by positive sentiment and consisted primarily of short reviews, resulting in class imbalance characteristics. Three deep learning models were evaluated, namely IndoBERT, Convolutional Neural Network (CNN), and Long Short-Term Memory (LSTM). Model performance was evaluated using accuracy and F1-score. Experimental results indicate that IndoBERT achieved the best performance, with an accuracy of 91.1% and a F1-score of 0.906, outperforming CNN and LSTM models. The findings suggest that transformer-based contextual embeddings are more effective for Indonesian short-text sentiment classification.
+DO  - 10.1109/iaict71158.2026.11620841
+DB  - Scopus
+AN  - 2-s2.0-105046926858
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis of Indonesian Family Drama Films on X Platform Using IndoBERT
+AU  - Deputra R.A.
+PY  - 2026
+T2  - 2026 International Conference on Enterprise and Industrial System Icoeins 2026
+AB  - This study conducts sentiment analysis for tweets in Indonesian language focusing on family drama movies using the IndoBERT model. A total of 10,317 tweets were crawled using a keyword-related crawling mechanism for discourse about four movie names. The dataset was manually annotated into positive and negative sentiment classes and then processed through several preprocessing stages including noise removal case folding text normalization and IndoBERT tokenization. The processed dataset was subsequently used to fine tune the IndoBERT model for sentiment classification tasks. Two experimental conditions were evaluated in this study. The first condition applied a baseline IndoBERT model trained on the original dataset. The second condition applied IndoBERT trained on an augmented dataset to address class imbalance. Data augmentation was performed using synonym replacement and back translation techniques to increase the representation of minority sentiment expressions. This process expanded the dataset from 10,317 to 12,969 tweets. Experimental results show that the baseline model achieved an accuracy of 0.86 with precision of 0.88 recall of 0.93 and an F1-score of 0.90. After augmentation the model achieved an accuracy of 0.90 with recall of 0.95 and an F1-score of 0.91. These findings demonstrate the effectiveness of IndoBERT and data augmentation for Indonesian sentiment classification.
+DO  - 10.1109/icoeins69996.2026.11605866
+DB  - Scopus
+AN  - 2-s2.0-105046375760
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis of Generative AI Usage in Indonesia using LSTM and BERT Models
+AU  - Atmojo A.P.A.
+PY  - 2026
+T2  - Proceedings 2026 International Conference on Current Research in Artificial Intelligence and Data Science Iccraids 2026
+AB  - Amidst the rapid advancements and nation-wide adoption of Generative AI (GenAI) in Indonesia, there also comes rising concern on the societal, economical, and ethical implications it brings. In guiding a society integrated with GenAI, it is important for stakeholders of the future to understand what the public thinks and how people generally feel about the technology. This study explores sentiment analysis towards GenAI on Indonesian social media by classifying posts into positive, neutral, and negative, using deep learning models LSTM and Bi-LSTM, and transformer-based models IndoBERT and IndoBERTweet in a comparative approach. The dataset consists of 2,730 texts scraped from the social media platform$X$, and was manually labelled by three annotators followed by validation using Fleiss' Kappa. The pipeline for the LSTM architecture includes a comprehensive pre-processing until stemming and word embeddings with fastText. The IndoBERT pipeline includes a minimal pre-processing and class weights to handle imbalance. By evaluation using standard classification metrics, the experiment results in the transformer models outperforming the deep learning models. IndoBERT and IndoBERTweet achieved an equal accuracy of 0.73, while Bi-LSTM achieved 0.61, and LSTM yielded the lowest with 0.59. Sentiment analysis across all four models results in a common pattern of the negative sentiment being the majority, indicating that there are more criticism and concern than support towards GenAI in Indonesian social media.
+DO  - 10.1109/iccraids67816.2026.11519758
+DB  - Scopus
+AN  - 2-s2.0-105041619129
+ER  - 
+
+TY  - CONF
+TI  - Sentiment Analysis on Tourism Villages with Sustainable Tourism Concept Based on Reviews on Google Maps using EMC-GCN and CNN-LSTM
+AU  - Kusumawardani R.P.
+PY  - 2026
+T2  - Icosdia 2026 Proceeding International Conference on Smart Data Intelligence and Analytics
+AB  - A tourism village is an area that offers unique rural experiences through natural beauty, local culture, and distinctive features that attract visitors. To support the development of tourism villages, sentiment analysis can be used to understand tourists’ perceptions based on online reviews. This study analyses Indonesian-language reviews of six tourism villages that have been recognised by the Indonesian Ministry of Tourism and Creative Economy (Kemenparekraf) for implementing sustainable tourism practices. These villages are Pujon Kidul, Pentingsari, Kete Kesu, Kampung Blekok, Umbul Ponggok, and Penglipuran. The reviews were collected from Google Maps and analysed at document and aspect levels. At the document level, the CNN-LSTM model with IndoBERT embeddings and balanced data achieved the best performance with an F1-score of 92.88%, outperforming other configurations, including various model combinations, imbalanced data, and self-trained embeddings. This work also introduces a modified “find_triplet” function, achieving an F1-score of 67.61% at the aspect level and demonstrating consistent performance on explicit reviews and categories with sufficient data. Positive sentiment frequently mentioned aspects such as location (tempat), scenery (pemandangan), atmosphere (suasana), ticket prices (harga tiket masuk), and local residents (warga sekitar), as well as the unique characteristics of each tourism village. In contrast, negative sentiment focused on toilets, access (akses), and parking (tempat parkir). Neutral sentiment tended to relate to facilities (fasilitas), services (layanan), or general information about the tourist villages.
+DO  - 10.1109/icosdia70683.2026.11689901
+DB  - Scopus
+AN  - 2-s2.0-105052634002
+ER  - 
+
+TY  - CONF
+TI  - Augmented Reality Sentiment Analysis on Smart Digital Translation Services
+AU  - Tiara K.A.
+PY  - 2026
+T2  - 2026 13th International Conference on ICT for Smart Society Iciss 2026
+AB  - The rapid advancement of smart digital services has accelerated the adoption of Augmented Reality (AR) technologies in multilingual communication platforms. Smart Digital Translation Services integrate AR-based camera scanning and image recognition features to facilitate real-time translation experiences. However, limited studies have examined how users perceive AR functionalities, particularly through Indonesian-language user feedback. This study aims to analyze public sentiment toward AR features in Smart Digital Translation Services using sentiment analysis and text mining approaches. Approximately 130,000 Indonesian-language user reviews were collected from the Google Play Store using Python3-based web scraping techniques. After preprocessing, filtering, and manual validation, 1,202 AR-related reviews were selected for analysis. Sentiment classification was conducted using an IndoBERT-based model evaluated through accuracy, precision, recall, and F1-score metrics. In addition, visualization techniques including sentiment distribution analysis, quarterly heatmaps, word clouds, and frequent word analysis were applied to identify user perception patterns and dominant discussion topics. The results indicate that the IndoBERT model achieved strong classification performance with balanced evaluation metrics. Positive sentiment dominated user perceptions, particularly regarding camera-based translation convenience and real-time scanning functionality. Nevertheless, negative feedback highlighted issues related to translation accuracy, AR scanning performance, camera functionality, and application stability. These findings provide valuable insights for improving AR-based digital translation services and enhancing long-term user satisfaction
+DO  - 10.1109/iciss71466.2026.11715433
+DB  - Scopus
+AN  - 2-s2.0-105054206673
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Public Opinion on the Free Nutritious Meal Program on Platform X Using Indobert and Twitter-XLM-ROBERTa
+AU  - Qurohman T.
+PY  - 2026
+T2  - 2026 International Conference on Data Science and Its Applications Icodsa 2026
+AB  - The Free Nutritious Meal (MBG) program has generated extensive public discourse on Platform X, where a single tweet may simultaneously express positive sentiment toward food quality and negative sentiment toward distribution. Standard sentence-level sentiment analysis cannot capture this multidimensional nature, motivating the use of Aspect-Based Sentiment Analysis (ABSA). This study classifies public sentiment on two predefined aspects, food quality and distribution, using 1,500 Indonesian-language tweets collected from Platform X during 2025. Two Transformer-based models, IndoBERT and Twitter-XLM-RoBERTa, are compared under an ablation study with three preprocessing scenarios (basic cleaning, S1; slang normalization, S2; language translation, S3), each evaluated over three random seeds. Weighted cross-entropy loss with label smoothing is employed during fine-tuning to address class imbalance. IndoBERT with slang normalization (S2) achieves the best overall mean Macro F1-Score of 0.7695 (±0.0029), outperforming Twitter-XLM-RoBERTa on both aspects; under repeated-seed evaluation, Twitter-XLM-RoBERTa shows no reliable benefit from slang normalization or translation, with its best result under basic cleaning (S1, 0.7407). Both models perform worse on the distribution aspect, where the neutral class is the main difficulty; inter-annotator agreement on a 322-tweet subsample was moderate for food quality$(\kappa=0.566)$and fair for distribution$(\kappa=0.256)$, indicating that this difficulty partly stems from ambiguity in the neutral-class definition, which conflates sentiment-neutral tweets with tweets where the aspect is not discussed. These results show that a monolingual Indonesian model can outperform a multilingual social-media model, and underscore the importance of multi-seed evaluation and annotation reliability reporting for small-test-set ABSA studies.
+DO  - 10.1109/icodsa71861.2026.11754828
+DB  - Scopus
+AN  - 2-s2.0-105058211372
+ER  - 
+
+TY  - CONF
+TI  - Aspect-Based Sentiment Analysis of Global, National, and Local Coffee Consumer Perceptions on Google Reviews Using a Python Model
+AU  - Michaela A.J.
+PY  - 2026
+T2  - Siml 2026 International Conference on Smart Computing Internet of Things and Machine Learning
+AB  - This study investigates consumer sentiments toward three tiers of coffee brands: global, national and local, using an aspect-based sentiment analysis (ABSA) of Google Maps Reviews. Data collection and analysis were conducted on a dataset of 3,034 reviews in Bahasa Indonesia from one brand for each tier. The research employed a nine-stage Python pipeline, starting from text preprocessing and followed by a rule-based approach for aspect extraction, followed by lexicon-based sentiment analysis, feature creation, model building and training with 5-fold stratified cross-validation. Five aspects were analyzed, as perceived by consumers: ambiance, packaging, price, service and taste. The research examined and compared seven supervised machine learning classifiers, including IndoBERT, SVM, Random Forest, Naive Bayes, Logistic Regression, Gradient Boosting and Decision Tree, under identical conditions, evaluating each about its accuracy along with weighted and macro-averaged precision, recall and F1-score. IndoBERT achieved the highest outcome with 0.9275 accuracy and 0.9275 weighted F1 and 0.8449 macro F1 metrics, closely trailed by SVM with 0.9242 accuracy and 0.9229 weighted F1. Cross-tier analysis revealed generally positive sentiments toward all three categories of coffee brands. Global brands were favored for their ambiance and taste but criticized for price and inconsistent service. National brands also had positive sentiments for ambiance and taste, yet there were observations of inconsistencies among outlets and long wait times for customers. Local brands were positively associated with their ambiance and taste but had some drawbacks, such as limited seating due to operational constraints. These findings may contribute to the development of more effective e-business strategies, improved customer relationship management and the designing of digital customer experiences within the Indonesian coffee retail landscape.
+DO  - 10.1109/siml69834.2026.11621279
+DB  - Scopus
+AN  - 2-s2.0-105047178204
+ER  - 
+
+TY  - CONF
+TI  - Sentiment analysis model development with knowledge enrichment based on dictionary using Dictabsa method and KBBI on Indonesian texts
+AU  - Kusumawardani R.P.
+PY  - 2026
+T2  - Procedia Computer Science
+AB  - The tourism sector holds an important role in the Indonesian economy. However, the post-COVID-19 pandemic has led to a behavioral trend where tourists have become more skeptical in choosing their tourism destinations. Sentiment analysis is conducted to understand tourists’ opinions and to maintain their trust. This research aims to build a DictABSA model, a sentiment polarity classification model injected with augmented knowledge from dictionaries, using Indonesian datasets. The model was trained with Indonesian tourism review dataset along with added knowledge from KBBI. Based on our findings, it is concluded that the injection of knowledge can improve the performance of a model in performing sentiment classification. The training experiments produced a DictABSA model with an f1-score of 79.7%, which is 1.53% higher than the models’ performance before knowledge enrichment.
+DO  - 10.1016/j.procs.2026.07.144
+SN  - 18770509
+DB  - Scopus
+AN  - 2-s2.0-105045830878
+ER  - 
+
+TY  - CONF
+TI  - Mapping Customer Satisfaction in E-Commerce Reviews Using Sentiment Analysis and Topic Modeling: Evidence from Shopee Indonesia
+AU  - Lumbantoruan E.C.L.
+PY  - 2026
+T2  - Proceedings 2026 5th Icera 2026 the International Conference on Electronics Representation and Algorithm
+AB  - The growth of e-commerce in Indonesia has led to a large volume of customer reviews that can be utilized as data sources for gaining deeper insights into user experiences. However, reviews on e-commerce platforms do not only reflect the user’s experience with the app but also encompass aspects such as products, sellers, promotions, payments, and delivery services. Therefore, this research aims to analyze Shopee customer reviews using a combination of sentiment analysis and topic modeling; the dataset comprises 5,000 Shopee customer reviews collected from the Google Play Store. In this analysis, sentiment is analyzed using the Indonesian language transformer model, while topic modeling is done with BERTopic to identify the main themes in customer reviews. Sentiment classification accuracy was obtained at 85% after being classified using user ratings as ground truth. The resulting topics were then categorized into three operational categories, namely App, Store, and Logistics. Results show that the Store category has the highest positive sentiment at 77.98%, followed by the App category at 54.31%; the Logistics category has the lowest positive sentiment at 32.11%.
+DO  - 10.1109/icera72709.2026.11666744
+DB  - Scopus
+AN  - 2-s2.0-105050615468
+ER  - 
+
+TY  - CONF
+TI  - Hygiene-Related Public Sentiment toward Indonesia's Makan Bergizi Gratis (MBG) Program: A Diagnostic Study of Transformer Behavior Under Extreme Class Imbalance
+AU  - Kowirya P.C.
+PY  - 2026
+T2  - Siml 2026 International Conference on Smart Computing Internet of Things and Machine Learning
+AB  - Public trust in large-scale school-feeding programs is highly sensitive to hygiene and food-safety concerns, yet systematic, real-time assessment of such perceptions remains limited. This study examines hygienerelated public sentiment toward Indonesia’s Makan Bergizi Gratis (MBG) program using Indonesian YouTube comments as a source of spontaneous public discourse. From 78,015 comments collected via the YouTube Data API (66,432 unique after deduplication), hygiene-related discussions were filtered using a food-safety keyword lexicon and manually annotated into negative, neutral, and positive sentiment classes, resulting in a severely imbalanced dataset $(\mathbf{N}=\mathbf{7, 1 9 0})$. Two transformerbased models, IndoBERTweet-v2 and XLM-RoBERTa, were fine-tuned using class-weighted cross-entropy and evaluated on a held-out test set. Although both models achieved high accuracy (approximately 0.99), macro-F1 remained low (0.33), with complete collapse on neutral and positive classes. Confusion-matrix analysis shows predictions overwhelmingly defaulted to the negative majority class. These findings indicate that under extreme class imbalance, hygiene-focused sentiment analysis functions more reliably as an early-warning signal for emerging risk narratives than as a balanced sentiment classifier.
+DO  - 10.1109/siml69834.2026.11621142
+DB  - Scopus
+AN  - 2-s2.0-105047174398
+ER  - 

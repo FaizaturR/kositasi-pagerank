@@ -1,0 +1,6 @@
+streamlit==1.68.0
+pandas
+requests
+networkx
+pyvis==0.3.2
+matplotlib

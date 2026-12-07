@@ -1,0 +1,20 @@
+{
+  "tahun_mulai": 2016,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"sentiment analysis\" OR \"opinion mining\" OR \"sentiment classification\")) AND TITLE-ABS-KEY((\"Indonesian language\" OR \"Bahasa Indonesia\" OR \"Indonesian text\" OR \"Indonesian social media\")) AND TITLE-ABS-KEY((Transformer OR BERT OR IndoBERT OR \"deep learning\" OR LSTM OR \"neural network\")) AND TITLE-ABS-KEY((\"positive sentiment\" OR \"negative sentiment\" OR \"neutral sentiment\" OR \"polarity classification\")) AND TITLE-ABS-KEY((Accuracy OR Precision OR Recall OR \"F1-Score\" OR \"model performance\" OR \"comparative evaluation\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=((\"sentiment analysis\" OR \"opinion mining\" OR \"sentiment classification\") AND (\"Indonesian language\" OR \"Bahasa Indonesia\" OR \"Indonesian text\" OR \"Indonesian social media\") AND (Transformer OR BERT OR IndoBERT OR \"deep learning\" OR LSTM OR \"neural network\") AND (\"positive sentiment\" OR \"negative sentiment\" OR \"neutral sentiment\" OR \"polarity classification\") AND (\"Accuracy\" OR \"Precision\" OR \"Recall\" OR \"F1-Score\" OR \"model performance\" OR \"comparative evaluation\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "sciencedirect": [
+    {
+      "title": "\"sentiment analysis\" OR \"opinion mining\" OR \"sentiment classification\"",
+      "qs": "\"Indonesian language\" OR \"Bahasa Indonesia\" OR \"Indonesian text\" OR \"Indonesian social media\" OR \"deep learning\" OR CNN OR GAN OR Transformer"
+    },
+    {
+      "title": "\"sentiment analysis\" OR \"opinion mining\" OR \"sentiment classification\"",
+      "qs": "\"Indonesian language\" OR \"Bahasa Indonesia\" OR \"Indonesian text\" OR \"Indonesian social media\" OR \"deep learning\" OR CNN OR GAN OR Transformer"
+    },
+    {
+      "title": "\"sentiment analysis\" OR \"opinion mining\" OR \"sentiment classification\"OR \"crop type mapping\"",
+      "qs": "\"classification accuracy\" OR \"Overall Accuracy\" OR \"F1-Score\" OR \"Kappa coefficient\" OR \"performance improvement\""
+    }
+  ]
+}

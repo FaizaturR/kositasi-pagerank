@@ -1,0 +1,127 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        
+            <script src="lib/bindings/utils.js"></script>
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/dist/vis-network.min.css" integrity="sha512-WgxfT5LWjfszlPHXRmBWHkV2eceiWTOBvrKCNbdgDYTHrT2AeLCGbF4sZlZw3UMN3WtL0tGUoIAKsu8mllg/XA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/dist/vis-network.min.js" integrity="sha512-LnvoEWDFrqGHlHmDD2101OrLcbsfkrzoSpvtSQtxK3RMnRV0eOkhhBN2dXHKRrUU8p2DGRTk35n4O8nWSVe1mQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+            
+        
+<center>
+<h1></h1>
+</center>
+
+<!-- <link rel="stylesheet" href="../node_modules/vis/dist/vis.min.css" type="text/css" />
+<script type="text/javascript" src="../node_modules/vis/dist/vis.js"> </script>-->
+        <link
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-eOJMYsd53ii+scO/bJGFsiCZc+5NDVN2yr8+0RDqr0Ql0h+rP48ckxlpbzKgwra6"
+          crossorigin="anonymous"
+        />
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-JEW9xMcG8R+pH31jmWH6WWP0WintQrMb4s7ZOdauHnUtxwoG2vI5DkLtS3qm9Ekf"
+          crossorigin="anonymous"
+        ></script>
+
+
+        <center>
+          <h1></h1>
+        </center>
+        <style type="text/css">
+
+             #mynetwork {
+                 width: 100%;
+                 height: 800px;
+                 background-color: #ffffff;
+                 border: 1px solid lightgray;
+                 position: relative;
+                 float: left;
+             }
+
+             
+
+             
+
+             
+        </style>
+    </head>
+
+
+    <body>
+        <div class="card" style="width: 100%">
+            
+            
+            <div id="mynetwork" class="card-body"></div>
+        </div>
+
+        
+        
+
+        <script type="text/javascript">
+
+              // initialize global variables.
+              var edges;
+              var nodes;
+              var allNodes;
+              var allEdges;
+              var nodeColors;
+              var originalNodes;
+              var network;
+              var container;
+              var options, data;
+              var filter = {
+                  item : '',
+                  property : '',
+                  value : []
+              };
+
+              
+
+              
+
+              // This method is responsible for drawing the graph, returns the drawn network
+              function drawGraph() {
+                  var container = document.getElementById('mynetwork');
+
+                  
+
+                  // parsing and collecting nodes and edges from the python
+                  nodes = new vis.DataSet([{"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.3390/rs11212492", "label": "Patch similarity convolutional neural ne", "shape": "dot", "size": 15, "title": "Patch similarity convolutional neural network for urban flood extent mapping using bi-temporal satellite multispectral imagery"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1109/jstars.2020.2971763", "label": "A CNN-Transformer Hybrid Approach for Cr", "shape": "dot", "size": 15, "title": "A CNN-Transformer Hybrid Approach for Crop Classification Using Multitemporal Multisensor Images"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1371/journal.pone.0272300", "label": "Using time series vector features for an", "shape": "dot", "size": 15, "title": "Using time series vector features for annual cultivated land mapping: A trial in northern Henan, China"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1016/j.compag.2023.108015", "label": "Comparisons between temporal statistical", "shape": "dot", "size": 15, "title": "Comparisons between temporal statistical metrics, time series stacks and phenological features derived from NASA Harmonized Landsat Sentinel-2 data for crop type mapping"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1007/s42452-023-05280-4", "label": "Semantic segmentation model for land cov", "shape": "dot", "size": 15, "title": "Semantic segmentation model for land cover classification from satellite images in Gambella National Park, Ethiopia"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.3390/agriculture13010010", "label": "Extracting Tea Plantations from Multitem", "shape": "dot", "size": 15, "title": "Extracting Tea Plantations from Multitemporal Sentinel-2 Images Based on Deep Learning Networks"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1080/10106049.2022.2146760", "label": "Land cover classification using Land Par", "shape": "dot", "size": 15, "title": "Land cover classification using Land Parcel\u00a0Identification System (LPIS) data and open source Eo-Learn library"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1109/jstars.2024.3430899", "label": "A Novel Coral Reef Classification Method", "shape": "dot", "size": 15, "title": "A Novel Coral Reef Classification Method Combining Radiative Transfer Model With Deep Learning"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1080/10106049.2024.2313001", "label": "A method for robust estimation of snow s", "shape": "dot", "size": 15, "title": "A method for robust estimation of snow seasonality metrics from Landsat and Sentinel-2 time series data over Atlas Mountains scale using Google Earth Engine"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1016/j.engappai.2025.112187", "label": "Land use and land cover change detection", "shape": "dot", "size": 15, "title": "Land use and land cover change detection from multisource satellite imagery \u2013 A hybrid convolutional neural network approach"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1016/j.atech.2025.101423", "label": "Severity classification of pepper vertic", "shape": "dot", "size": 15, "title": "Severity classification of pepper verticillium wilt from UAV multispectral imagery using a fuzzy deep neural network"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1186/s13007-025-01398-1", "label": "Unified estimation of rice canopy leaf a", "shape": "dot", "size": 15, "title": "Unified estimation of rice canopy leaf area index over multiple periods based on UAV multispectral imagery and deep learning"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1016/j.isprsjprs.2025.08.019", "label": "Enhanced agricultural land use/land cove", "shape": "dot", "size": 15, "title": "Enhanced agricultural land use/land cover classification in the Nile Delta using Sentinel-1 and Sentinel-2 data and machine learning"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1109/icgmrs66001.2025.11065565", "label": "Soil Texture Classification Based on Dee", "shape": "dot", "size": 15, "title": "Soil Texture Classification Based on Deep Learning Networks and Multi-Source Remote Sensing Images"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1109/iccais67508.2025.11262127", "label": "Robust Small Methane Plume Segmentation ", "shape": "dot", "size": 15, "title": "Robust Small Methane Plume Segmentation in Satellite Imagery"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1109/iceca66444.2025.11383158", "label": "Adaptive Preprocessing Mechanism of Sate", "shape": "dot", "size": 15, "title": "Adaptive Preprocessing Mechanism of Satellite Imagery for Vegetation Land Cover Identification"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1016/j.srs.2026.100498", "label": "Assessing the effectiveness of deep embe", "shape": "dot", "size": 15, "title": "Assessing the effectiveness of deep embeddings for tree species classification in the Dutch Forest Inventory"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1016/j.rse.2026.115594", "label": "STCAFormer: Spatio-temporal cross attent", "shape": "dot", "size": 15, "title": "STCAFormer: Spatio-temporal cross attention based transformer for fusion of remote sensing images"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1007/s40328-026-00498-1", "label": "Instance segmentation of different spati", "shape": "dot", "size": 15, "title": "Instance segmentation of different spatial resolution satellite images with Mask R-CNN integration"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.3390/w18172126", "label": "Water Body Extraction in the Middle Reac", "shape": "dot", "size": 15, "title": "Water Body Extraction in the Middle Reaches of the Heilongjiang River Based on Interpretable Machine Learning"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.3390/rs18172860", "label": "CL-LGFM: Early-Season Winter Wheat Mappi", "shape": "dot", "size": 15, "title": "CL-LGFM: Early-Season Winter Wheat Mapping by Integrating Sentinel-2 NDVI and GPM Precipitation Data\u2014A Case Study in the Chaohu Basin, China"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1007/s42979-026-04938-1", "label": "An IoT-Enabled Real-Time Crop Prediction", "shape": "dot", "size": 15, "title": "An IoT-Enabled Real-Time Crop Prediction Framework Utilizing a Depth-Wise Separable Convolutional Neural Network with Nizar Optimization Algorithm"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.3390/rs18091413", "label": "MMDFRNet: Dynamic Cross-Modal Decoupling", "shape": "dot", "size": 15, "title": "MMDFRNet: Dynamic Cross-Modal Decoupling and Alignment for Robust Rice Mapping"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.5194/isprs-archives-xlviii-4-w18-2025-179-2026", "label": "Deep Learning-Driven Wildfire Detection ", "shape": "dot", "size": 15, "title": "Deep Learning-Driven Wildfire Detection in T\u00fcrkiye Using Sentinel-2 Imagery and Convolutional Neural Networks"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1109/gtsd70918.2026.11722426", "label": "AI-Driven Coffee Plantation Mapping and ", "shape": "dot", "size": 15, "title": "AI-Driven Coffee Plantation Mapping and Monitoring Using Sentinel-2 Multispectral Time Series"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1007/978-3-032-08511-5_24", "label": "WaterIDViT: Open Water Body Extraction i", "shape": "dot", "size": 15, "title": "WaterIDViT: Open Water Body Extraction in High-Resolution Remote Sensing Images Using Vision Transformers"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.3390/su18021026", "label": "Automated Sunflower Head Detection and Y", "shape": "dot", "size": 15, "title": "Automated Sunflower Head Detection and Yield Estimation from High-Resolution UAV Imagery Using YOLOv11 for Precision Agriculture"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1007/978-981-95-1410-6_18", "label": "Research on Water Body Extraction Based ", "shape": "dot", "size": 15, "title": "Research on Water Body Extraction Based on ESA WorldCover Data and Deep Learning Networks"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1080/01431161.2026.2722342", "label": "Design of an iterative vision transforme", "shape": "dot", "size": 15, "title": "Design of an iterative vision transformer and LSTM-attention framework for multiple temporal wildfire detection and severity mapping using Sentinel-2 and MODIS data samples"}, {"color": "#97c2fc", "font": {"color": "#222222"}, "id": "10.1109/iciptm69057.2026.11465257", "label": "A Review on LULC Change Detection Using ", "shape": "dot", "size": 15, "title": "A Review on LULC Change Detection Using Machine Learning Algorithms in Google Earth Engine"}]);
+                  edges = new vis.DataSet([{"from": "10.3390/rs11212492", "title": "2 referensi sama", "to": "10.1371/journal.pone.0272300", "value": 2, "width": 2}, {"from": "10.3390/rs11212492", "title": "1 referensi sama", "to": "10.3390/agriculture13010010", "value": 1, "width": 1}, {"from": "10.3390/rs11212492", "title": "1 referensi sama", "to": "10.1016/j.engappai.2025.112187", "value": 1, "width": 1}, {"from": "10.3390/rs11212492", "title": "2 referensi sama", "to": "10.1109/iccais67508.2025.11262127", "value": 2, "width": 2}, {"from": "10.3390/rs11212492", "title": "1 referensi sama", "to": "10.5194/isprs-archives-xlviii-4-w18-2025-179-2026", "value": 1, "width": 1}, {"from": "10.3390/rs11212492", "title": "1 referensi sama", "to": "10.1007/978-981-95-1410-6_18", "value": 1, "width": 1}, {"from": "10.1109/jstars.2020.2971763", "title": "1 referensi sama", "to": "10.3390/agriculture13010010", "value": 1, "width": 1}, {"from": "10.1109/jstars.2020.2971763", "title": "1 referensi sama", "to": "10.1016/j.isprsjprs.2025.08.019", "value": 1, "width": 1}, {"from": "10.1109/jstars.2020.2971763", "title": "1 referensi sama", "to": "10.1016/j.srs.2026.100498", "value": 1, "width": 1}, {"from": "10.1109/jstars.2020.2971763", "title": "1 referensi sama", "to": "10.3390/rs18091413", "value": 1, "width": 1}, {"from": "10.1371/journal.pone.0272300", "title": "2 referensi sama", "to": "10.1016/j.compag.2023.108015", "value": 2, "width": 2}, {"from": "10.1371/journal.pone.0272300", "title": "3 referensi sama", "to": "10.3390/agriculture13010010", "value": 3, "width": 3}, {"from": "10.1371/journal.pone.0272300", "title": "2 referensi sama", "to": "10.1016/j.engappai.2025.112187", "value": 2, "width": 2}, {"from": "10.1371/journal.pone.0272300", "title": "1 referensi sama", "to": "10.1186/s13007-025-01398-1", "value": 1, "width": 1}, {"from": "10.1371/journal.pone.0272300", "title": "5 referensi sama", "to": "10.1016/j.isprsjprs.2025.08.019", "value": 5, "width": 5}, {"from": "10.1371/journal.pone.0272300", "title": "1 referensi sama", "to": "10.1016/j.srs.2026.100498", "value": 1, "width": 1}, {"from": "10.1371/journal.pone.0272300", "title": "1 referensi sama", "to": "10.1007/s40328-026-00498-1", "value": 1, "width": 1}, {"from": "10.1016/j.compag.2023.108015", "title": "2 referensi sama", "to": "10.3390/agriculture13010010", "value": 2, "width": 2}, {"from": "10.1016/j.compag.2023.108015", "title": "2 referensi sama", "to": "10.1080/10106049.2024.2313001", "value": 2, "width": 2}, {"from": "10.1016/j.compag.2023.108015", "title": "2 referensi sama", "to": "10.1016/j.isprsjprs.2025.08.019", "value": 2, "width": 2}, {"from": "10.1016/j.compag.2023.108015", "title": "2 referensi sama", "to": "10.1016/j.srs.2026.100498", "value": 2, "width": 2}, {"from": "10.1016/j.compag.2023.108015", "title": "1 referensi sama", "to": "10.3390/rs18091413", "value": 1, "width": 1}, {"from": "10.1007/s42452-023-05280-4", "title": "1 referensi sama", "to": "10.3390/agriculture13010010", "value": 1, "width": 1}, {"from": "10.1007/s42452-023-05280-4", "title": "1 referensi sama", "to": "10.1016/j.isprsjprs.2025.08.019", "value": 1, "width": 1}, {"from": "10.3390/agriculture13010010", "title": "1 referensi sama", "to": "10.1109/jstars.2024.3430899", "value": 1, "width": 1}, {"from": "10.3390/agriculture13010010", "title": "3 referensi sama", "to": "10.1016/j.isprsjprs.2025.08.019", "value": 3, "width": 3}, {"from": "10.3390/agriculture13010010", "title": "1 referensi sama", "to": "10.1109/iccais67508.2025.11262127", "value": 1, "width": 1}, {"from": "10.3390/agriculture13010010", "title": "3 referensi sama", "to": "10.1016/j.srs.2026.100498", "value": 3, "width": 3}, {"from": "10.3390/agriculture13010010", "title": "2 referensi sama", "to": "10.3390/w18172126", "value": 2, "width": 2}, {"from": "10.3390/agriculture13010010", "title": "3 referensi sama", "to": "10.3390/rs18091413", "value": 3, "width": 3}, {"from": "10.3390/agriculture13010010", "title": "1 referensi sama", "to": "10.5194/isprs-archives-xlviii-4-w18-2025-179-2026", "value": 1, "width": 1}, {"from": "10.3390/agriculture13010010", "title": "1 referensi sama", "to": "10.1007/978-3-032-08511-5_24", "value": 1, "width": 1}, {"from": "10.3390/agriculture13010010", "title": "1 referensi sama", "to": "10.1007/978-981-95-1410-6_18", "value": 1, "width": 1}, {"from": "10.3390/agriculture13010010", "title": "1 referensi sama", "to": "10.1109/iciptm69057.2026.11465257", "value": 1, "width": 1}, {"from": "10.1080/10106049.2022.2146760", "title": "1 referensi sama", "to": "10.3390/w18172126", "value": 1, "width": 1}, {"from": "10.1080/10106049.2022.2146760", "title": "1 referensi sama", "to": "10.1007/978-3-032-08511-5_24", "value": 1, "width": 1}, {"from": "10.1080/10106049.2022.2146760", "title": "1 referensi sama", "to": "10.1007/978-981-95-1410-6_18", "value": 1, "width": 1}, {"from": "10.1109/jstars.2024.3430899", "title": "1 referensi sama", "to": "10.1109/iccais67508.2025.11262127", "value": 1, "width": 1}, {"from": "10.1109/jstars.2024.3430899", "title": "1 referensi sama", "to": "10.3390/w18172126", "value": 1, "width": 1}, {"from": "10.1109/jstars.2024.3430899", "title": "1 referensi sama", "to": "10.3390/rs18091413", "value": 1, "width": 1}, {"from": "10.1080/10106049.2024.2313001", "title": "1 referensi sama", "to": "10.1016/j.isprsjprs.2025.08.019", "value": 1, "width": 1}, {"from": "10.1080/10106049.2024.2313001", "title": "1 referensi sama", "to": "10.1016/j.srs.2026.100498", "value": 1, "width": 1}, {"from": "10.1080/10106049.2024.2313001", "title": "1 referensi sama", "to": "10.3390/w18172126", "value": 1, "width": 1}, {"from": "10.1016/j.engappai.2025.112187", "title": "2 referensi sama", "to": "10.1016/j.isprsjprs.2025.08.019", "value": 2, "width": 2}, {"from": "10.1016/j.engappai.2025.112187", "title": "1 referensi sama", "to": "10.1007/s40328-026-00498-1", "value": 1, "width": 1}, {"from": "10.1016/j.engappai.2025.112187", "title": "2 referensi sama", "to": "10.1109/iciptm69057.2026.11465257", "value": 2, "width": 2}, {"from": "10.1186/s13007-025-01398-1", "title": "1 referensi sama", "to": "10.1016/j.isprsjprs.2025.08.019", "value": 1, "width": 1}, {"from": "10.1016/j.isprsjprs.2025.08.019", "title": "2 referensi sama", "to": "10.1016/j.srs.2026.100498", "value": 2, "width": 2}, {"from": "10.1016/j.isprsjprs.2025.08.019", "title": "1 referensi sama", "to": "10.1007/s40328-026-00498-1", "value": 1, "width": 1}, {"from": "10.1016/j.isprsjprs.2025.08.019", "title": "2 referensi sama", "to": "10.3390/w18172126", "value": 2, "width": 2}, {"from": "10.1016/j.isprsjprs.2025.08.019", "title": "1 referensi sama", "to": "10.1007/978-3-032-08511-5_24", "value": 1, "width": 1}, {"from": "10.1016/j.isprsjprs.2025.08.019", "title": "1 referensi sama", "to": "10.1109/iciptm69057.2026.11465257", "value": 1, "width": 1}, {"from": "10.1109/iccais67508.2025.11262127", "title": "1 referensi sama", "to": "10.3390/w18172126", "value": 1, "width": 1}, {"from": "10.1109/iccais67508.2025.11262127", "title": "1 referensi sama", "to": "10.3390/rs18091413", "value": 1, "width": 1}, {"from": "10.1109/iccais67508.2025.11262127", "title": "2 referensi sama", "to": "10.1007/978-981-95-1410-6_18", "value": 2, "width": 2}, {"from": "10.1016/j.srs.2026.100498", "title": "1 referensi sama", "to": "10.1016/j.rse.2026.115594", "value": 1, "width": 1}, {"from": "10.1016/j.srs.2026.100498", "title": "1 referensi sama", "to": "10.1109/iciptm69057.2026.11465257", "value": 1, "width": 1}, {"from": "10.1007/s40328-026-00498-1", "title": "1 referensi sama", "to": "10.1007/978-3-032-08511-5_24", "value": 1, "width": 1}, {"from": "10.1007/s40328-026-00498-1", "title": "1 referensi sama", "to": "10.1007/978-981-95-1410-6_18", "value": 1, "width": 1}, {"from": "10.3390/w18172126", "title": "1 referensi sama", "to": "10.3390/rs18091413", "value": 1, "width": 1}, {"from": "10.3390/w18172126", "title": "1 referensi sama", "to": "10.5194/isprs-archives-xlviii-4-w18-2025-179-2026", "value": 1, "width": 1}, {"from": "10.3390/w18172126", "title": "4 referensi sama", "to": "10.1007/978-3-032-08511-5_24", "value": 4, "width": 4}, {"from": "10.3390/w18172126", "title": "2 referensi sama", "to": "10.1007/978-981-95-1410-6_18", "value": 2, "width": 2}, {"from": "10.3390/rs18091413", "title": "1 referensi sama", "to": "10.1007/978-3-032-08511-5_24", "value": 1, "width": 1}, {"from": "10.3390/rs18091413", "title": "1 referensi sama", "to": "10.1007/978-981-95-1410-6_18", "value": 1, "width": 1}, {"from": "10.1007/978-3-032-08511-5_24", "title": "2 referensi sama", "to": "10.1007/978-981-95-1410-6_18", "value": 2, "width": 2}]);
+
+                  nodeColors = {};
+                  allNodes = nodes.get({ returnType: "Object" });
+                  for (nodeId in allNodes) {
+                    nodeColors[nodeId] = allNodes[nodeId].color;
+                  }
+                  allEdges = edges.get({ returnType: "Object" });
+                  // adding nodes and edges to the graph
+                  data = {nodes: nodes, edges: edges};
+
+                  var options = {"nodes": {"shape": "dot", "font": {"size": 10}}, "edges": {"smooth": {"type": "continuous"}, "color": {"opacity": 0.5}}, "physics": {"enabled": true, "barnesHut": {"gravitationalConstant": -5000, "springLength": 200}}, "interaction": {"hover": true, "navigationButtons": true}};
+
+                  
+
+
+                  
+
+                  network = new vis.Network(container, data, options);
+
+                  
+
+                  
+
+                  
+
+
+                  
+
+                  return network;
+
+              }
+              drawGraph();
+        </script>
+    </body>
+</html>
