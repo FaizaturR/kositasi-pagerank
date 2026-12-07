@@ -1,15 +1,5 @@
-"""Tampilan Streamlit untuk skrip SLR. Skrip asli dijalankan apa adanya.
-
-Letakkan file ini satu folder dengan jalankan.py, slr_fetch.py, dan skrip lainnya.
-"""
+"""Tampilan Streamlit untuk hasil skrip SLR & bibliometrik."""
 import html
-import io
-import os
-import shutil
-import subprocess
-import sys
-import tempfile
-import zipfile
 from pathlib import Path
 
 import networkx as nx
@@ -18,8 +8,6 @@ import plotly.graph_objects as go
 import streamlit as st
 
 AKAR = Path(__file__).resolve().parent
-FOLDER_DATA = ["hasil_baru", "hasil_slr", "hasil_ekstraksi",
-               "hasil_kositasi", "hasil_bibliographic_graph"]
 
 TOPIK = ("Analisis Sentimen pada Teks Berbahasa Indonesia Menggunakan "
          "Deep Learning dan Transformer")
@@ -46,140 +34,9 @@ html,body,[class*="css"]{font-family:'DM Sans',sans-serif}
 """, unsafe_allow_html=True)
 
 
-def folder_kerja():
-    """Salinan proyek per pengguna, karena skrip menulis ke folder relatif."""
-    if "folder" not in st.session_state:
-        tujuan = Path(tempfile.mkdtemp(prefix="slr_"))
-        for skrip in AKAR.glob("*.py"):
-            shutil.copy(skrip, tujuan)
-        for nama in FOLDER_DATA:
-            if (AKAR / nama).is_dir():
-                shutil.copytree(AKAR / nama, tujuan / nama)
-        st.session_state.folder = str(tujuan)
-    return Path(st.session_state.folder)
-
-
-def jalankan(skrip):
-    env = {**os.environ, "PYTHONIOENCODING": "utf-8", "MPLBACKEND": "Agg"}
-    kotak, log = st.empty(), []
-    with st.spinner(f"Menjalankan {skrip} ..."):
-        proses = subprocess.Popen(
-            [sys.executable, "-u", skrip], cwd=folder_kerja(), env=env,
-            stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-            text=True, encoding="utf-8", errors="replace")
-        for baris in proses.stdout:
-            log.append(baris.rstrip())
-            kotak.code("\n".join(log[-25:]))
-        proses.wait()
-    # slr_fetch mencetak galat tanpa selalu mengembalikan kode gagal, jadi log tetap ditampilkan
-    if proses.returncode == 0:
-        st.success("Proses selesai. Periksa log untuk pesan galat.")
-    else:
-        st.error("Proses gagal. Periksa log di atas.")
-
-
-def tampilkan_hasil(nama_folder):
-    folder = folder_kerja() / nama_folder
-    berkas = sorted(f for f in folder.glob("*") if f.is_file()) if folder.is_dir() else []
-    if not berkas:
-        st.info(f"Belum ada file di {nama_folder}/")
-        return
-    st.subheader(f"Isi folder {nama_folder}/")
-    for f in berkas:
-        kiri, kanan = st.columns([4, 1])
-        kiri.write(f"{f.name} ({f.stat().st_size / 1024:,.0f} KB)")
-        kanan.download_button("Unduh", f.read_bytes(), f.name,
-                              key=f"{nama_folder}/{f.name}", on_click="ignore")
-    for f in berkas:
-        if f.suffix == ".png":
-            st.image(str(f))
-        elif f.suffix == ".html":
-            if st.checkbox(f"Tampilkan {f.name} (graf besar bisa berat)", key=f"lihat_{f.name}"):
-                st.iframe(f.read_text(encoding="utf-8"), height=820)
-
-
-def pakai_hasil_terbaru():
-    """Skrip unduh/ekstraksi membaca hasil_slr/, sedangkan pencarian menulis ke hasil_baru/."""
-    asal = folder_kerja() / "hasil_baru" / "hasil_tanpa_duplikat.csv"
-    if st.button("Pakai hasil pencarian terbaru (salin dari hasil_baru ke hasil_slr)",
-                 disabled=not asal.exists()):
-        (folder_kerja() / "hasil_slr").mkdir(exist_ok=True)
-        shutil.copy(asal, folder_kerja() / "hasil_slr" / asal.name)
-        st.success("Disalin.")
-
-
-# ---------- Halaman ----------
-def pencarian():
-    st.header("1. Pencarian artikel")
-    berkas = folder_kerja() / "kueri.py"
-    isi = st.text_area("Kueri (kueri.py)", berkas.read_text(encoding="utf-8"), height=420)
-    st.caption("kueri.py adalah kode Python. Perubahan hanya berlaku di sesi ini.")
-    sandi_masuk = st.text_input("Sandi", type="password")
-    if st.button("Jalankan jalankan.py", type="primary"):
-        # Pencarian memakai kuota API key pemilik, jadi hanya yang tahu sandi boleh menjalankan
-        try:
-            sandi = st.secrets.get("SANDI", "")
-        except Exception:
-            sandi = ""
-        if not sandi or sandi_masuk != sandi:
-            st.error("Sandi salah, atau SANDI belum diisi di Secrets.")
-            return
-        berkas.write_text(isi, encoding="utf-8")
-        jalankan("jalankan.py")
-    tampilkan_hasil("hasil_baru")
-
-
-def duplikat():
-    st.header("2. Hapus duplikat")
-    if st.button("Jalankan hapus_duplikat.py", type="primary"):
-        jalankan("hapus_duplikat.py")
-    tampilkan_hasil("hasil_baru")
-
-
-def unduh_pdf():
-    st.header("3. Unduh PDF")
-    pakai_hasil_terbaru()
-    if st.button("Jalankan download_pdf.py", type="primary"):
-        jalankan("download_pdf.py")
-    laporan = folder_kerja() / "laporan_download_pdf.csv"
-    if laporan.exists():
-        st.download_button("Unduh laporan", laporan.read_bytes(), laporan.name,
-                           on_click="ignore")
-    pdf = sorted((folder_kerja() / "pdf_artikel").glob("*.pdf"))
-    if pdf:
-        buf = io.BytesIO()
-        with zipfile.ZipFile(buf, "w") as z:
-            for f in pdf:
-                z.write(f, f.name)
-        st.download_button(f"Unduh {len(pdf)} PDF (zip)", buf.getvalue(),
-                           "pdf_artikel.zip", on_click="ignore")
-
-
-def referensi():
-    st.header("4. Ekstraksi referensi")
-    pakai_hasil_terbaru()
-    if st.button("Jalankan ekstrak_referensi.py", type="primary"):
-        jalankan("ekstrak_referensi.py")
-    tampilkan_hasil("hasil_ekstraksi")
-
-
-def kositasi():
-    st.header("5. Analisis ko-sitasi")
-    if st.button("Jalankan analisis_kositasi.py", type="primary"):
-        jalankan("analisis_kositasi.py")
-    tampilkan_hasil("hasil_kositasi")
-
-
-def coupling():
-    st.header("6. Bibliographic coupling")
-    if st.button("Jalankan bibliographic_graph.py", type="primary"):
-        jalankan("bibliographic_graph.py")
-    tampilkan_hasil("hasil_bibliographic_graph")
-
-
 # ---------- Tampilan hasil ----------
 def baca(*bagian):
-    berkas = folder_kerja().joinpath(*bagian)
+    berkas = AKAR.joinpath(*bagian)
     if not berkas.exists():
         return None
     try:
@@ -286,7 +143,7 @@ def halaman_jaringan(judul, folder, nama, kol_a, kol_b, bobot, warna, awal):
     cek_kecocokan()
     data = baca(folder, nama)
     if data is None or data.empty:
-        st.info("Belum ada hasil. Jalankan skripnya di menu Jalankan Proses.")
+        st.info("Belum ada hasil. Jalankan skripnya lalu push hasilnya.")
         return
     node = pd.concat([data[kol_a], data[kol_b]]).nunique()
     maks = int(data[bobot].max())
@@ -306,13 +163,6 @@ def halaman_jaringan(judul, folder, nama, kol_a, kol_b, bobot, warna, awal):
                        nama, "text/csv", on_click="ignore")
 
 
-def proses():
-    langkah = {"1. Pencarian": pencarian, "2. Hapus duplikat": duplikat,
-               "3. Unduh PDF": unduh_pdf, "4. Ekstraksi referensi": referensi,
-               "5. Ko-sitasi": kositasi, "6. Bibliographic coupling": coupling}
-    langkah[st.selectbox("Pilih langkah", list(langkah))]()
-
-
 def tentang():
     st.markdown("### Tentang aplikasi")
     st.write("Aplikasi analisis bibliometrik berbasis graf untuk systematic literature review.")
@@ -327,7 +177,7 @@ with st.sidebar:
     st.caption("Research network explorer")
     st.markdown("---")
     halaman = st.radio("NAVIGASI", ["Dashboard", "Bibliographic Coupling", "Co-Citation",
-                                    "Jalankan Proses", "Tentang Aplikasi"])
+                                    "Tentang Aplikasi"])
     st.markdown("---")
     st.markdown("**TOPIK PENELITIAN**")
     st.caption(TOPIK)
@@ -348,4 +198,4 @@ elif halaman == "Co-Citation":
     halaman_jaringan("📖 Co-Citation", "hasil_kositasi", "hubungan_kositasi.csv",
                      "Referensi 1", "Referensi 2", "Frekuensi Ko-sitasi", "#8B5CF6", 2)
 else:
-    (proses if halaman == "Jalankan Proses" else tentang)()
+    tentang()
