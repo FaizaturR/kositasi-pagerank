@@ -4,3 +4,5 @@ requests
 networkx
 pyvis==0.3.2
 matplotlib
+plotly
+scipy
