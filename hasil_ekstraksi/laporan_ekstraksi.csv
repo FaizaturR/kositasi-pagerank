@@ -1,33 +1,469 @@
 ﻿Judul Artikel,DOI,Jumlah Referensi,Status
+Evaluation of the accuracy of transfer learning on sentiment analysis for Indonesian tweets,10.1109/icicos.2017.8276367,7,Berhasil
+Sentiment Analysis of Indonesian News Using Deep Learning (Case Study: TVKU Broadcast),10.1109/isemantic.2018.8549723,12,Berhasil
+Aspect-Based Sentiment Analysis Using Convolutional Neural Network and Bidirectional Long Short-Term Memory,10.1109/icaicta.2018.8541300,12,Berhasil
+FVEC feature and machine learning approach for Indonesian opinion mining on youtube comments,10.1109/eecsi.2018.8752791,11,Berhasil
+Analysis of convolution neural network for transfer learning of sentiment analysis in Indonesian tweets,10.1145/3239283.3239299,6,Berhasil
+Sentiment analysis: A comparison of deep learning neural network algorithm with SVM and naïve Bayes for Indonesian text,10.1088/1742-6596/971/1/012049,1,Berhasil
+Indonesian Twitter Data Pre-processing for the Emotion Recognition,10.1109/isriti48646.2019.9034653,16,Berhasil
+A Benchmark of Modeling for Sentiment Analysis of the Indonesian Presidential Election in 2019,10.1109/citsm47753.2019.8965387,11,Berhasil
+Positional embedding and context representation for Indonesian targeted aspect-based sentiment analysis,10.1109/icacsis47736.2019.8979737,13,Berhasil
+Effective use of augmentation degree and language model for synonym-based text augmentation on Indonesian text classification,10.1109/icacsis47736.2019.8979733,14,Berhasil
+Improving Bi-LSTM Performance for Indonesian Sentiment Analysis Using Paragraph Vector,10.1109/icaicta.2019.8904199,23,Berhasil
+Word embedding comparison for Indonesian language sentiment analysis,10.1109/icaiit.2019.8834536,11,Berhasil
+Aspect Detection and Sentiment Classification Using Deep Neural Network for Indonesian Aspect-Based Sentiment Analysis,10.1109/ialp.2018.8629181,18,Berhasil
+Twitter sentiment analysis in under-resourced languages using byte-level recurrent neural model,10.14569/ijacsa.2019.0100815,23,Berhasil
+Sentiment analysis using recurrent neural network-lstm in bahasa Indonesia,,0,DOI kosong
+Mining public opinion on radicalism in social media via sentiment analysis,10.24507/ijicic.16.05.1787,0,HTTP 404
+Long short term memory convolutional neural network for Indonesian sentiment analysis towards touristic destination reviews,10.1109/isemantic50169.2020.9234210,18,Berhasil
+Fine-tuning Pretrained Multilingual BERT Model for Indonesian Aspect-based Sentiment Analysis,10.1109/icaicta49861.2020.9428882,10,Berhasil
+Improving Indonesian Text Classification Using Multilingual Language Model,10.1109/icaicta49861.2020.9429038,15,Berhasil
+Aspect-level Sentiment Analysis for Social Media Data in the Political Domain using Hierarchical Attention and Position Embeddings,10.1109/icodsa50139.2020.9212883,7,Berhasil
 Sentiment analysis of informal malay tweets with deep learning,10.11591/ijai.v9.i2.pp212-220,21,Berhasil
 Extraction Sentiment Analysis Using naive Bayes Algorithm and Reducing Noise Word applied in Indonesian Language,10.1088/1757-899x/835/1/012051,10,Berhasil
+Sentiment Analysis using Recurrent Neural Network,10.1088/1742-6596/1471/1/012018,7,Berhasil
+Aspect Extraction for Tourist Spot Review in Indonesian Language using BERT,10.1109/icaiic48513.2020.9065263,24,Berhasil
+Analysis of Convolutional Neural Network for Lifelong Learning on Indonesian Sentiment Analysis,10.1145/3424311.3424331,4,Berhasil
+Deep Learning for Sentiment Analysis in Indonesian Novel Review,10.1109/icst50505.2020.9732785,17,Berhasil
+Sentiment analysis of Indonesian hotel reviews: from classical machine learning to deep learning,10.26555/ijain.v7i3.737,30,Berhasil
+Implementation Word2Vec for Feature Expansion in Twitter Sentiment Analysis,10.29207/resti.v5i5.3325,15,Berhasil
+BERT Fine-Tuning for Sentiment Analysis on Indonesian Mobile Apps Reviews,10.1145/3479645.3479679,33,Berhasil
+Aspect Term Extraction Using Deep Learning-Based Approach on Indonesian Restaurant Reviews,10.1109/icoict52021.2021.9527472,14,Berhasil
+Convolutional Neural Networks for Indonesian Aspect-Based Sentiment Analysis Tourism Review,10.1109/icoict52021.2021.9527518,22,Berhasil
+A multi domains short message sentiment classification using hybrid neural network architecture,10.11591/eei.v10i4.2790,28,Berhasil
+Enhancing text classification performance by preprocessing misspelled words in Indonesian language,10.12928/telkomnika.v19i4.20369,23,Berhasil
+A sentiment analysis study for twitter using the various model of convolutional neural network,10.1088/1742-6596/1918/4/042136,10,Berhasil
+The accuracy of transfer learning using neural network method for sentiment analysis problem on Indonesian tweets,10.1088/1742-6596/1725/1/012015,3,Berhasil
+Sentiment analysis towards Jokowi`s government using twitter data with convolutional neural network method,10.1088/1742-6596/1722/1/012017,1,Berhasil
+Sentiment Analysis for Movie Review in Bahasa Indonesia Using BERT,10.1109/databia53375.2021.9650096,14,Berhasil
+Performance Analysis of Hybrid Architectures of Deep Learning for Indonesian Sentiment Analysis,10.1007/978-981-16-7334-4_2,9,Berhasil
+Indonesian Digital Wallet Sentiment Analysis Using CNN and LSTM Method,10.1109/icaibda53487.2021.9689712,8,Berhasil
+A Comparison of Lexicon-based and Transformer-based Sentiment Analysis on Code-mixed of Low-Resource Languages,10.1109/iccsai53272.2021.9609781,16,Berhasil
+Sentiment Analysis Using Word2vec and Long Short-Term Memory (LSTM) for Indonesian Hotel Reviews,10.1016/j.procs.2021.01.061,10,Berhasil
+Multiview Sentiment Analysis with Image-Text-Concept Features of Indonesian Social Media Posts,10.22266/ijies2021.0430.47,55,Berhasil
+Finetunning IndoBERT to Understand Indonesian Stock Trader Slang Language,10.1109/iccsai53272.2021.9609746,20,Berhasil
+Sentiment Analysis of Indonesian Government Policies in Handling Covid 19 Through Twitter Data,10.1109/isriti54043.2021.9702784,13,Berhasil
+Sentiment Analysis in Reviews About Beaches in Bali on Tripadvisor Using Recurrent Neural Network (RNN),10.1109/itis53497.2021.9791501,14,Berhasil
+Sentiment Analysis on Social Security Administrator for Health Using Recurrent Neural Network,10.1109/isriti54043.2021.9702816,10,Berhasil
+A Social Media Analytics on How People Feel about Their Cancelled Homecoming during Covid-19 Pandemic,10.1109/icvee54186.2021.9649721,17,Berhasil
+Developing semantic annotation representation of social media sentiments and metadata as resource description framework a study of indonesian new capital related tweets written in bahasa,10.1145/3575882.3575926,16,Berhasil
+COVID-19 Vaccines in Indonesia: A Public Opinion Study Based on Twitter Data Multidimensional Sentiment Analysis,10.1145/3568231.3568246,18,Berhasil
+Sentiment Analysis of Indonesian New Capitol (IKN) Tweets by Stacked Generalization of Deep Learning,10.1145/3575882.3575922,13,Berhasil
+Aspect-based sentiment analysis for hotel reviews using an improved model of long short-term memory,10.26555/ijain.v8i3.691,29,Berhasil
+SENTIMENT CLASSIFICATION FOR INDONESIAN SENTENCES USING MULTILINGUAL TRANSFORMERS MODEL,10.24507/icicel.16.10.1047,0,HTTP 404
+Abusive comment identification on Indonesian social media data using hybrid deep learning,10.11591/ijai.v11.i3.pp895-904,29,Berhasil
+IndoXLNet: Pre-Trained Language Model for Bahasa Indonesia,10.14445/22315381/ijett-v70i5p240,0,Referensi tidak tersedia
+Sentiment classification of delta robot trajectory control using word embedding and convolutional neural network,10.11591/ijeecs.v26.i1.pp211-220,27,Berhasil
 Opinion Triplet Extraction for Aspect-Based Sentiment Analysis Using Co-Extraction Approach,10.32890/jict2022.21.2.5,27,Berhasil
+BERT for Natural Language Processing in Bahasa Indonesia,10.1109/icicyta57421.2022.10038230,55,Berhasil
+Pre-Trained Word Embeddings for Sarcasm Detection in Indonesian Tweets: A Comparative Study,10.1109/icitacee55701.2022.9924084,0,Referensi tidak tersedia
+Indonesian Sentiment Analysis Model from Social Media by Stacking BERT and BI-LSTM,10.1109/aidas56890.2022.9918717,0,Referensi tidak tersedia
+Evaluation of Machine Learning Performance Based on BERT Data Representation with LSTM Model to Conduct Sentiment Analysis in Indonesian for Predicting Voices of Social Media Users in the 2024 Indonesia Presidential Election,10.1109/icoiact55506.2022.9972206,12,Berhasil
+Developing Sentiment Analysis of Indonesian Social Media Based on Convolutional Neural Network for Smarter Society,10.1109/iciss55894.2022.9915148,35,Berhasil
+A Hybrid CNN-LSTM Model with Word-Emoji Embedding for Improving the Twitter Sentiment Analysis on Indonesia's PPKM Policy,10.1109/icitisee57756.2022.10057720,24,Berhasil
+Sentiment Analysis of State Capital Relocation of Indonesia using Convolutional Neural Network,10.1109/icced56140.2022.10010503,47,Berhasil
+Experimentation of Various Preprocessing Pipelines for Sentiment Analysis on Twitter Data about New Indonesia's Capital City Using SVM and CNN,10.1109/o-cocosda202257103.2022.9997982,24,Berhasil
+Improving IndoBERT for Sentiment Analysis on Indonesian Stock Trader Slang Language,10.1109/iotais56727.2022.9975975,14,Berhasil
+Sentiment Analysis of Government Policy Regarding PPKM on Twitter Using LSTM,10.1109/icoris56080.2022.10031474,21,Berhasil
+Twitter-based Sentiment Analysis for Indonesian Drug Products using Supervised Feature Engineering,10.1109/isriti56927.2022.10053058,24,Berhasil
+Classification of Sentiment Analysis Against Omnibus Law on Twitter Social Media and News Websites Using the Naïve Bayes Method,10.1109/isriti56927.2022.10052796,6,Berhasil
+Sentiment Analysis in Sundanese Using Pre-trained Multilingual Language Models,10.1109/icaicta56449.2022.9932940,7,Berhasil
+Multilingual Natural Language Understanding for the FPT.AI Conversational Platform,10.1109/kse56063.2022.9953794,14,Berhasil
+Twitter Sentiment Analysis of Indonesian Airlines Using LSTM,10.1109/iotais56727.2022.9975946,15,Berhasil
+Design of a Tourism Recommendation System Based on Sentiment Analysis with Lexicon LSTM,10.1109/isesd56103.2022.9980738,24,Berhasil
+Financial News Sentiment Analysis using Modified VADER for Stock Price Prediction,10.1109/icaicta56449.2022.9932925,7,Berhasil
+Are University Students Independent: Twitter Sentiment Analysis of Independent Learning in Independent Campus Using RoBERTa Base IndoLEM Sentiment Classifier Model,10.1109/ismode53584.2022.9743110,9,Berhasil
+Sentiment Analysis of Text Memes: A Comparison among Supervised Machine Learning Methods,10.23919/eecsi56542.2022.9946506,19,Berhasil
+Sentiment Analysis Model for KlikIndomaret Android App During Pandemic Using Vader and Transformers NLTK Library,10.1109/ieem55944.2022.9989577,20,Berhasil
+TWEETS SENTIMENT ON PPKM POLICY AS A COVID-19 RESPONSE IN INDONESIA,10.21817/indjcse/2022/v13i1/221301302,23,Berhasil
+"What can we learn from MOOC: A sentiment analysis, n-gram, and topic modeling approach",10.1109/icitda55840.2022.9971305,52,Berhasil
+Contextual Text Analytics Framework for Citizen Report Classification: A Case Study Using the Indonesian Language,10.1109/access.2022.3158940,67,Berhasil
+Text Preprocessing for Optimal Accuracy in Indonesian Sentiment Analysis Using a Deep Learning Model with Word Embedding,10.1063/5.0126116,20,Berhasil
+Sentiment analysis of Indonesian datasets based on a hybrid deep-learning strategy,10.1186/s40537-023-00782-9,39,Berhasil
+Aspect-based sentiment analysis on student reviews using the Indo-Bert base model,10.1051/e3sconf/202344802004,25,Berhasil
+CODE-MIXED SENTIMENT ANALYSIS INDONESIAN-ENGLISH USING TRANSFORMER MODEL,10.24507/icicel.17.11.1295,0,HTTP 404
 Sentiment Analysis of Honkai: Star Rail Indonesian Language Reviews on Google Play Store Using Bidirectional Encoder Representations from Transformers Method,10.52088/ijesty.v3i3.462,13,Berhasil
+A deep learning approach for sentiment analysis of hate tweets,10.1063/5.0125765,16,Berhasil
+Deep learning-based application for multilevel sentiment analysis of Indonesian hotel reviews,10.1016/j.heliyon.2023.e17147,44,Berhasil
+"Sentiment Analysis of Public Acceptance of Covid-19 Vaccines Types in Indonesia using Naïve Bayes, Support Vector Machine, and Long Short-Term Memory (LSTM)",10.29207/resti.v7i3.4737,24,Berhasil
 Deep learning for Twitter sentiment analysis about the pros and cons of Covid-19 vaccines in Indonesia,10.1063/5.0128686,22,Berhasil
+Combination of convolutional neural network and long short-term memory to enhance the sentiment analysis result with the Indonesian language,10.1063/5.0112878,22,Berhasil
+Graph-Based Semi-Supervised Deep Learning for Indonesian Aspect-Based Sentiment Analysis,10.3390/bdcc7010005,47,Berhasil
+Analysis of Government Policy Sentiment Regarding Vacation during the COVID-19 Pandemic Using the Bidirectional Encoder Representation from Transformers (BERT),10.3390/data8030046,72,Berhasil
+Modified EDA and Backtranslation Augmentation in Deep Learning Models for Indonesian Aspect-Based Sentiment Analysis,10.28991/esj-2023-07-01-018,24,Berhasil
+SENTIMENT ANALYSIS OF THE NATIONAL COVID-19 VACCINATION PROGRAM ON TWITTER USING THE BIDIRECTIONAL ENCODER REPRESENTATION FROM TRANSFORMER,10.24507/icicel.17.02.201,0,HTTP 404
+Transformer-Based Indonesian Language Model for Emotion Classification and Sentiment Analysis,10.1109/icitcom60176.2023.10442970,37,Berhasil
+Sentiment Analysis of Skincare Product Reviews in Indonesian Language using IndoBERT and LSTM,10.1109/itis59651.2023.10420222,24,Berhasil
+IndoBERT Based Data Augmentation for Indonesian Text Classification,10.1109/icitri59340.2023.10250061,20,Berhasil
+Understanding Citizen Feedback of Jakarta Government Super App: Leveraging Deep Learning Models,10.1109/isc257844.2023.10293572,13,Berhasil
+Multilabel Sentiment Analysis Of Hate Speech Using The Combination Of Indo Bert Lite And Bidirectional Lstm-Cnn Methods With Grid Search Hyperparameter Optimization,10.1109/citsm60085.2023.10455196,17,Berhasil
+Domain-Specific Language Model Post-Training for Indonesian Financial NLP,10.1109/iceei59426.2023.10346625,14,Berhasil
+Clarifact-AI: Detecting Fake News in Indonesian Language with Natural Language Processing Using BiLSTM and IndoBERT Models,10.1109/iciss59129.2023.10291714,8,Berhasil
+A Fine-tuned BERT-based Approach for Sentiment Analysis of Indonesian Public Towards ChatGPT,10.1109/icsgteis60500.2023.10424123,11,Berhasil
+Analysis of Public Opinion on Public Transportation in Bandung and Jakarta in Twitter using Indonesian Bidirectional Encoder Representations from Transformer,10.1109/iaict59002.2023.10205608,14,Berhasil
+Enhancing Hate Speech Detection in Social Media Using IndoBERT Model: A Study of Sentiment Analysis during the 2024 Indonesia Presidential Election,10.1109/icca59364.2023.10401700,12,Berhasil
 Sentiment Analysis Regarding the Name of 'Nusantara' in Indonesia's New Capital City Using Convolutional Neural Network,10.1109/icced60214.2023.10425579,22,Berhasil
-Sentiment Analysis towards Cryptocurrency and NFT in Bahasa Indonesia for Twitter Large Amount Data Using BERT,,0,DOI kosong
+Code-Mixed Sentiment Analysis using Transformer for Twitter Social Media Data,10.14569/ijacsa.2023.0141053,13,Berhasil
+Deep Learning Approach for Aspect-Based Sentiment Analysis on Indonesian Hospitals Reviews,10.1109/icic60109.2023.10381908,19,Berhasil
+Understanding User Perception of Ride-Hailing Services Sentiment Analysis and Topic Modelling using IndoBERT and BERTopic,10.1109/icondbtm59210.2023.10327320,28,Berhasil
+Indo LEGO-ABSA: A Multitask Generative Aspect Based Sentiment Analysis for Indonesian Language,10.1109/iceei59426.2023.10346852,28,Berhasil
+Unveiling Sentiments in Javanese Text: A Study on Sentiment Analysis for the Javanese Language,10.1109/itis59651.2023.10420121,28,Berhasil
+Adaptation of Multilingual T5 Transformer for Indonesian Language,10.1109/itis59651.2023.10420049,39,Berhasil
+Comparison of Transformer Based and Traditional Models on Sentiment Analysis on Social Media Datasets,10.1109/ic2ie60547.2023.10331232,39,Berhasil
+Top Layer Selection in Pretrained Models for Sentiment Analysis on Biodiversity Tweets in Bahasa Indonesia,10.1109/ic3ina60834.2023.10285786,20,Berhasil
+Aspect-Based Sentiment Analysis of Indonesian Restaurant Reviews in Bahasa Indonesia using Word2Vec and SVM,10.1109/icicyta60173.2023.10428819,23,Berhasil
+Sentiment Analysis on the Issue of the Palestine-Israel Conflict on Twitter Using the Convolutional Neural Network Algorithm,10.1109/icwt58823.2023.10335101,16,Berhasil
+Sentiment Analysis on Tokopedia Product Reviews using Natural Language Processing,10.1109/icimcis60089.2023.10348996,25,Berhasil
+Evaluating the Sentiment Analysis from Auto-Generated Summary Text Using IndoBERT Fine-Tuning Model in Indonesian News Text,10.1109/cicn59264.2023.10402345,33,Berhasil
+Sentiment Analysis on Indonesian-Sundanese Code-Mixed Data,10.1109/i2ct57861.2023.10126254,17,Berhasil
+Sentiment Analysis in Indonesian Healthcare Applications using IndoBERT Approach,10.14569/ijacsa.2023.0140813,24,Berhasil
+"Evaluation of Public Health Centers Performance through Sentiment Analysis using LSTM in Bali Province, Indonesia",10.1109/citsm60085.2023.10455607,24,Berhasil
+Hate Speech Detection in Indonesian Song Lyric Using BERT,10.1109/icced60214.2023.10425528,17,Berhasil
+Hate Speech Detection using CNN and BiGRU with Attention Mechanism on Twitter,10.1109/comnetsat59769.2023.10420628,26,Berhasil
+Using Twitter Data for Telecommunication Service Improvement: A Case Study of Telkomsel Indonesia,10.1109/icaicta59291.2023.10390485,35,Berhasil
+Deep Learning Model for Classifying Public Opinions on Energy Sector IHSG Stocks on the Twitter Social Media Platform,10.1109/airosip58759.2023.10873969,20,Berhasil
+Analysis of K-popers Sentiment of Indonesian Entertainment World with Convolutional Neural Network Algorithm,10.1109/icced60214.2023.10425503,31,Berhasil
+Exploring the Boundless Potential of Deep Learning in Gender Prediction from Indonesian Names,10.1109/icvee59738.2023.10348281,19,Berhasil
+Sentiment Analysis on Investment Education from Twitter using Ensemble Learning,10.1109/isemantic59612.2023.10295308,21,Berhasil
+Comparison of the Indobert Optimization Hyperparameter Algorithm for Radicalism Sentiment Analysis,10.1109/citsm60085.2023.10455590,33,Berhasil
+Sentiment Classification of Indonesian Emotion Related to Vaccination Event using LSTM,10.1109/aiiot58121.2023.10174581,16,Berhasil
+Aspect Based Sentiment Analysis Using Recurrent Neural Networks (RNN) on Social Media Twitter,10.1109/icodsa58501.2023.10276768,14,Berhasil
+Revealing Indonesian Netizens' Sentiments Towards Halal Food: A Machine Learning Approach,10.1109/ic3ina60834.2023.10285754,24,Berhasil
+Adversarial Reprogramming as Natural Multitask and Compression Enabler,10.1109/vtc2023-spring57618.2023.10199881,16,Berhasil
+Sentiment Analysis on News Headlines of Nation's Capital Relocation Using CNN and SVM,10.1109/citsm60085.2023.10455228,30,Berhasil
+The Implementation of Probabilistic Neural Networks to Sentiment Analysis of National Principle and Religion Issues in Indonesia,10.33168/jsms.2023.0520,30,Berhasil
+Bidirectional Long Short-Term Memory for Analysis of Public Opinion Sentiment on Government Policy During the COVID-19 Pandemic,10.14569/ijacsa.2023.0141189,36,Berhasil
+How Does the Public React to the Electric Vehicle Tax Incentive Policy? A Sentiment Analysis,10.15826/jtr.2023.9.3.150,45,Berhasil
+Social Media Text Analysis on Public’s Sentiments of Covid-19 Booster Vaccines,10.1007/978-3-031-37105-9_15,15,Berhasil
+Optimizing Sentiment Analysis of Indonesian Texts: Enhancing Deep Learning Models with Genetic Algorithm-Based Feature Selection,10.30880/jscdm.2024.05.02.016,37,Berhasil
+Enhancing Sentiment Analysis of Indonesian Tourism Video Content Commentary on TikTok: A FastText and Bi-LSTM Approach,10.48084/etasr.8859,52,Berhasil
+Exploring Sentiment Analysis for the Indonesian Presidential Election Through Online Reviews Using Multi-Label Classification with a Deep Learning Algorithm,10.3390/info15110705,33,Berhasil
+ABSA of Indonesian customer reviews using IndoBERT: single-sentence and sentence-pair classification approaches,10.11591/eei.v13i5.8032,33,Berhasil
+Twitter Sentiment Analysis Towards Candidates of the 2024 Indonesian Presidential Election,10.29207/resti.v8i4.5839,20,Berhasil
+Opinion mining on Indonesian tourism TikTok video content using fasttext and multilayer long short-term memory,10.1063/5.0202656,22,Berhasil
+Data-Driven Insights for Mobile Banking App Improvement: A Sentiment Analysis and Topic Modelling Approach for SimobiPlus User Reviews,10.14445/22315381/ijett-v72i6p132,39,Berhasil
+Sentimental Analysis of Twitter Data Using Machine Learning and Deep Learning: Nickel Ore Export Restrictions to Europe Under Jokowi’s Administration 2022,10.14329/apjis.2024.34.2.400,0,Referensi tidak tersedia
+ChatGPT's performance evaluation for annotating multi-label text in Indonesian language,10.1063/5.0210320,20,Berhasil
+Sentiment analysis on the issue of COVID-19 vaccination using LSTM and fasttext,10.1063/5.0192849,15,Berhasil
+Customer Sentiment Analysis of Local Skincare Reviews Using IndoBERT and Graph Neural Networks,10.1109/icicyta64807.2024.10912986,18,Berhasil
+Hybrid Models for Emotion Classification and Sentiment Analysis in Indonesian Language,10.1155/2024/2826773,40,Berhasil
+Hybrid approach sentiment analysis using Transformer-LSTM in the Indonesian language,10.1109/isriti64779.2024.10963365,32,Berhasil
+Indonesian Tweet Emotion Detection Using IndoBERT,10.1109/icimtech63123.2024.10780847,13,Berhasil
+The hybrid of BERT and deep learning models for Indonesian sentiment analysis,10.11591/ijeecs.v33.i1.pp591-602,23,Berhasil
+LLM2Vec Sentence Embeddings Analysis in Sentiment Classification,10.1109/icodse63307.2024.10829901,29,Berhasil
+Comparative Analysis of Deep Learning Models for Multi-label Sentiment Classification of 2024 Presidential Election Comments,10.1109/icicos62600.2024.10636889,24,Berhasil
+BERT-based combination of convolutional and recurrent neural network for indonesian sentiment analysis,10.1016/j.asoc.2023.111112,18,Berhasil
+Hybrid Deep Learning CNN and BiLSTM with FastText as Feature Expansion for Sentiment Analysis in President Election 2024,10.1109/comnetsat63286.2024.10862946,29,Berhasil
+Multi-Label Aspect-Sentiment Classification on Indonesian Cosmetic Product Reviews with IndoBERT Model,10.14569/ijacsa.2024.0151168,30,Berhasil
+Sentiment Analysis on a Large Indonesian Product Review Dataset,10.20473/jisebi.10.1.167-178,47,Berhasil
+Utilizing Sentiment Insights for Software Evalution with Aspect-Based Sentiment Analysis in App Reviews Using IndoBERT-Lite,10.1109/isriti64779.2024.10963515,21,Berhasil
+Sentiment Analysis of Electric Vehicle Incentives Using CNN-LSTM and SVM Models,10.1109/icic64337.2024.10956949,30,Berhasil
+Segmentation Word to Improve Performance Sentiment Analysis for Indonesian Language,10.54216/fpa.150213,30,Berhasil
+Code-Mixed Sentiment Analysis on Indonesian-Javanese-English Text Using Transformer Models,10.1109/icitisee63424.2024.10730138,29,Berhasil
+Leveraging Zero-Shot Learning in Large Language Models for Sentiment Analysis: A Comparative Study on the Indonesian Language,10.1109/icimcis63449.2024.10956237,34,Berhasil
+Sentiment Analysis of TikTok Comments on Indonesian Presidential Elections Using IndoBERT,10.1109/iccit62134.2024.10701256,43,Berhasil
+Aspect-Based Sentiment Analysis on PLN Mobile Application Using Word Embedding Bert and GRU Classification Algorithm: a Case Study of Play Store Comments in 2023,10.1109/isriti64779.2024.10963459,12,Berhasil
+Classification of Indonesian Sarcasm Tweets on X Platform Using Deep Learning,10.1109/icicos62600.2024.10636904,19,Berhasil
+Evaluating Public Opinion on the 2024 Indonesian Presidential Election Candidate: An IndoBERT Approach to Twitter Sentiment Analysis,10.1109/icscc62041.2024.10690796,19,Berhasil
+Deep Learning Model for Sentiment Analysis in the Use of Informal Language and Slang On Social Media,10.1109/icced64257.2024.10983073,9,Berhasil
+IdSarcasm: Benchmarking and Evaluating Language Models for Indonesian Sarcasm Detection,10.1109/access.2024.3416955,43,Berhasil
+Fine-Grained Sentiment Classification of Public Opinion on Electric Cars in Indonesia Using IndoBERT,10.1109/isemantic63362.2024.10762277,0,Referensi tidak tersedia
+Understanding Public Opinions of Government Measures Against COVID-19 Through Twitter Sentiment Analysis,10.33168/jliss.2024.0201,14,Berhasil
+Explicit Content Classification in Indonesian Song Lyrics Using the LSTM-CNN Method,10.1109/icic64337.2024.10956794,27,Berhasil
+Leveraging IndoBert for CyberBullying Classification on Social Media,10.1109/icsintesa62455.2024.10747874,17,Berhasil
+Image Captioning With Sentiment for Indonesian,10.1109/icoabcd63526.2024.10704319,28,Berhasil
+Optimizing IndoRoBERTa Model for Multi-Class Classification of Sentiment & Emotion on Indonesian Twitter,10.1109/itis64716.2024.10845566,23,Berhasil
+Comparison of Bidirectional-LSTM and GRU Models for Sentiment Analysis in Bahasa Indonesia,10.1109/incitest64888.2024.11121460,14,Berhasil
+Aspect-Based Sentiment Analysis on Social Media X for Electric Vehicles (EV) in Indonesia Using IndoBERT and Machine Learning,10.1109/icic64337.2024.10956679,9,Berhasil
+Sentiment Analysis on YouTube Comment Data for the Candidate Debate in the 2024 Presidential Election of the Republic of Indonesia,10.1109/aidas63860.2024.10730443,25,Berhasil
+Emotion Detection on Fraudulent Accounts Using BERT and Kleinberg's Burst Algorithms in Indonesian Text,10.1109/inista62901.2024.10683849,15,Berhasil
+Negation Handling on XLNet Using Dependency Parser for Sentiment Analysis,10.1109/icicyta64807.2024.10913246,20,Berhasil
 Leveraging IndoBERT and Google NLP for Learning Evaluation Tool,10.1109/icet64717.2024.10778447,27,Berhasil
+Investigation of challenges in aspect-based sentiment analysis enhanced using softmax function on twitter during the 2024 Indonesian presidential election,10.1016/j.procs.2024.10.327,15,Berhasil
+Sentiment Analysis of Presidential Candidate Debates from YouTube Videos,10.1109/aims61812.2024.10512640,21,Berhasil
+Convolutional Neural Network for Sentiment Analysis of Indonesian Online News,10.1109/bts-i2c63534.2024.10941990,7,Berhasil
+Sentiment Analysis of Quick Count Results of the 2024 Indonesian Presidential Election on Social Media,10.1109/eecsi63442.2024.10776216,23,Berhasil
+Determining Intent: Sentiment Analysis Based on the Classification of Indonesian Tourist Destination Review Texts,10.12720/jait.15.10.1106-1116,51,Berhasil
+Sentiment Analysis Through Prompt Engineering with GPT-4 on the SmSA IndoNLU Dataset,10.1109/icimcis63449.2024.10957095,24,Berhasil
+Word Level Language Identification in Indonesian-Javanese-English Code-Mixed Text,10.1016/j.procs.2024.10.183,26,Berhasil
+Digital Traces in Tourism: Leveraging NLP to Evaluate Tourist Experiences Across Southeast Asian Destinations,10.1109/iaict62357.2024.10617479,25,Berhasil
+ChatGPT Label: Comparing the Quality of Human-Generated and LLM-Generated Annotations in Low-Resource Language NLP Tasks,10.1109/access.2024.3402809,39,Berhasil
+Understanding Fine-Grained Sentiments of Super-Priority Destination Visitors using Multi-task Learning for Extraction of Aspect Terms and Polarity Classification on Reviews,10.1016/j.procs.2024.03.045,19,Berhasil
+Comparison of Classification Algorithm In Sentiment Analysis of E-Commerce App Comments Based on Feature Extraction and Imbalanced Handling Technique,10.1109/icoiact64819.2024.10913244,30,Berhasil
+Multilingual Sentiment Analysis using DistilBert,10.1109/icaiqsa64000.2024.10882364,17,Berhasil
+Exploring public sentiment on Madurese batik using backpropagation neural network,10.1051/epjconf/202534401026,26,Berhasil
+Ontology-Driven Emotion Multi-Class Classification and Influence Analysis of User Opinions on Online Travel Agency,10.3390/fi17120582,52,Berhasil
+Sentiment Analysis of Meme Images Using Deep Neural Network Based on Keypoint Representation,10.3390/informatics12040118,36,Berhasil
+Investigating the Role of Logistics Delivery Services in Shaping Customer Satisfaction: LLM-Aspect-Based Sentiment Analysis of Perceived Quality in Indonesian E-Commerce,10.3390/jtaer20040345,63,Berhasil
+ALBERTIR: A BERT-Based Pretraining for Indonesian Religious Texts Using Qur'an and Hadith Translations,10.48084/etasr.12977,29,Berhasil
 "Sentiment Classification on Indodax Using Term Frequency, FastText, and Neural Attention Models",10.29207/resti.v9i5.6871,23,Berhasil
+Multilabel classification sentiment analysis on Indonesian mobile app reviews,10.11591/ijai.v14.i5.pp4226-4234,36,Berhasil
+Assessing Indonesian Islamic schools’ readiness for the independent curriculum using text analytics,10.31893/multirev.2025336,54,Berhasil
+Clustering on Sentiment Analysis: Effect of Twitter Dataset,10.37934/araset.51.1.3951,32,Berhasil
+Enhancing Aspect-Based Sentiment Analysis in Tourism Reviews Through Hybrid Data Augmentation,10.47738/jads.v6i3.842,21,Berhasil
+Early Detection of Environmental Issues from Social Media using IndoBERT and LDA: Case Study of Pollution and Deforestation in Indonesia,10.1051/e3sconf/202564505005,10,Berhasil
+A Comparative Study of Traditional and Deep Learning Approaches for Multiclass Classification of Tourism News,10.18280/mmep.120702,40,Berhasil
 SENTIMENT ANALYSIS OF EMOJI AND LATINIZED ARABIC IN INDONESIAN YOUTUBE COMMENTS: A LABERT-LSTM MODEL,10.37385/jaets.v6i2.7000,36,Berhasil
-Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in Indonesian Travel User-Generated Content,10.20473/jisebi.11.1.30-40,28,Berhasil
-Analyzing Twitter Sentiment on Stock Using the Bidirectional Encoder Representations (BERT) Based on the Transformer Model,10.1109/it64745.2025.10930290,22,Berhasil
-Leveraging IndoBERT-BiLSTM for Sentiment Analysis in Digital Reviews: A Strategic Approach to Service Quality Improvement in Baylink Services at Bank Meratera,10.1109/icic68054.2025.11309548,14,Berhasil
-Sentiment Analysis of Indonesian Hashtag #kaburajadulu Using CNN,10.1109/icitcom66635.2025.11265040,20,Berhasil
+Optimizing BERT Models with Fine-Tuning for Indonesian Twitter Sentiment Analysis,10.58346/jowua.2025.i2.016,31,Berhasil
+Modeling sentiment analysis of Indonesian biodiversity policy Tweets using IndoBERTweet,10.11591/ijai.v14.i3.pp2389-2401,30,Berhasil
+Sentiment Analysis of ChatGPT on Indonesian Text using Hybrid CNN and Bi-LSTM,10.29207/resti.v9i2.6334,17,Berhasil
+The Impact of Online Reviews to Predict The Number of International Tourists,10.15575/join.v10i1.1409,18,Berhasil
+A knowledge-enhanced directed graph isomorphism network for multimodal sarcasm detection,10.1108/el-07-2024-0198,52,Berhasil
+"Sentiment Analysis for Political Debates on YouTube Comments using BERT Labeling, Random Oversampling, and Multinomial Naïve Bayes",10.62411/jcta.11668,25,Berhasil
+Domain-Specific Fine-Tuning of IndoBERT for Aspect-Based Sentiment Analysis in Indonesian Travel User-Generated Content,10.20473/jisebi.11.1.30-40,27,Berhasil
+Advancing Hate Speech Detection in Indonesian Language Using Graph Neural Networks and TF-IDF,10.29207/resti.v9i1.6179,28,Berhasil
+TEXT NORMALIZATION FOR INDONESIAN SLANG WORDS IN SENTIMENT ANALYSIS DEVELOPMENT,10.24507/icicelb.16.02.121,0,HTTP 404
 Sentiment Analysis on 2024 Regional Elections using Hybrid CNN-SVM with Semantic Features and Word2Vec,10.1109/icadeis65852.2025.10933385,24,Berhasil
-Sentiment Analysis of TikTok User Comments on QRIS Adoption in Indonesia Using IndoBERT,10.1016/j.procs.2025.08.265,66,Berhasil
-Aspect-Based Sentiment Analysis of Indonesian YouTube Comments on Electric and Hybrid Vehicles Using IndoBERT and IndoRoBERTa,10.1109/icdsg67714.2025.11381348,16,Berhasil
+Transformer-Enhanced Indonesian Cryptocurrency Sentiment Analysis for Social Media Trading Prediction,10.1109/icetisi67983.2025.11405930,16,Berhasil
+ASTE-RL: A Reinforcement Learning-Based Aspect Sentiment Triplet Extraction in Bahasa Indonesia,10.1109/icodse68111.2025.11351796,8,Berhasil
+"Benchmarking BoW, TF-IDF and Bert-Based Sentiment Analysis in Low-Resource Minang Language",10.1109/icic68054.2025.11309385,41,Berhasil
+Sentiment Analysis on Indonesian Public Perception of Electric Vehicles Using IndoBERT and SMOTE,10.1109/icaisd68166.2025.11385356,20,Berhasil
+Sentiment Classification of Gofood Reviews with IndoBert: A Case Study of Food Ordering Apps in Indonesia,10.1109/icatei67676.2025.11405019,15,Berhasil
+Sentiment Analysis on Indonesian Stock Market Texts: A Comparative Study of Support Vector Machine (SVM) and IndoBERT,10.1109/icodse68111.2025.11351619,23,Berhasil
+Benchmarking Open-Source Large Language Models for Sentiment and Emotion Classification in Indonesian Tweets,10.1109/access.2025.3574629,29,Berhasil
 Evaluating CNN-BiLSTM for Sentiment Classification in Indonesian App Reviews: The Role of Label Granularity and Lexicon Features,10.1109/eecsi67060.2025.11290331,22,Berhasil
-A Comparison of Computational Approaches for Sentiment Analysis on Public Opinions About Education in Indonesia,10.1109/iaict65714.2025.11100431,26,Berhasil
-Mitigating Technostress in Indonesian Maternity Application: An Evaluation Using the PyABSA Framework for Aspect-Based Sentiment Analysis,10.1109/icodsa67155.2025.11157354,39,Berhasil
+Optimizing Transformer-Based Models for Financial Sentiment in Indonesian Stock Tweets,10.1109/itis67966.2025.11308959,21,Berhasil
+Implementation of IndoBERT and Gated Recurrent Unit for Sarcasm Detection in Indonesian Text,10.1109/icoict66265.2025.11193036,22,Berhasil
+Sentiment Analysis of Public Perception Towards Indonesia's Free Meal Program (MBG) from X Data Using VADER and IndoBERT,10.1109/icaides67265.2025.11404001,33,Berhasil
+Sentiment Analysis on Shopee App User Feedback: A Comparison of LSTM and BiLSTM Algorithms,10.1109/siml65326.2025.11081164,10,Berhasil
+A Hybrid Lexicon-LLM Framework for Aspect- Based Sentiment Analysis in Indonesian Text,10.1109/bts-i2c67944.2025.11399479,10,Berhasil
+Aspect-Based Sentiment Analysis of blu Application Reviews Using IndoBERT,10.1109/icdsg67714.2025.11381388,25,Berhasil
+Leveraging IndoBERT-BiLSTM for Sentiment Analysis in Digital Reviews: A Strategic Approach to Service Quality Improvement in Baylink Services at Bank Meratera,10.1109/icic68054.2025.11309548,14,Berhasil
+LLM Based Sentiment Analysis in Private Social Media: Case Study of My Tel-U App,10.1109/icodsa67155.2025.11157236,23,Berhasil
+Multimodal Sentiment Analysis of Users on Platform X Using Hybrid CNN and BiLSTM with GloVe Feature Expansion,10.1109/comnetsat68601.2025.11324638,13,Berhasil
+Automated Label Extraction for Sentiment Analysis in Indonesian Text,10.18517/ijaseit.15.3.20602,40,Berhasil
+A Deep Learning Approach to Sentiment Analysis of Indonesian Stock Market Using IndoBERT,10.1109/ice3is66769.2025.11281119,18,Berhasil
+Public Sentiment Analysis on Budget Efficiency Measures in Prabowonomics: A 2025 Indonesian Economic Policy Study Using IndoBERT,10.1109/iceeie66203.2025.11252163,21,Berhasil
+Performance Comparison Analysis of Aspect-Based Sentiment Analysis (ABSA) in Deep Learning and Machine Learning on Indonesia's Tourism Destinations on Google Maps,10.1109/isemantic67418.2025.11292266,18,Berhasil
+Multi-Label Emotion Classification for Indonesian Text using IndoBERT Fine-Tuning,10.1109/elticom67568.2025.11336043,21,Berhasil
+Sentiment Analysis on Indonesian Military Law Debate Using Machine Learning and IndoBERT,10.1109/iccit65724.2025.11167858,36,Berhasil
+Implementation of IndoBERT and Random Forest Algorithms for TikTok User Review Classification,10.1109/icsintesa68165.2025.11413778,19,Berhasil
+Contextual Spelling Corrector for Indonesian Text Preprocessing: A Comparative Analysis of Large Language Models,10.1109/iaict65714.2025.11100636,26,Berhasil
+FastText-Enhanced Hybrid Deep Learning with Genetic Algorithm for Sentiment Analysis of Indonesia's 2024 Regional Election on X,10.1109/icoict66265.2025.11192939,24,Berhasil
+Development of AcehX for Sentiment Analysis Using a BERT-Based Model,10.1109/o-cocosda68185.2025.11384824,20,Berhasil
+Cross Domain Sentiment Analysis in Indonesian Using a Transformer-Based Language Model,10.1109/icic68054.2025.11309449,22,Berhasil
+Comparative Study of BERT and KNN Algorithms for Indonesian Climate Change Sentiment Analysis,10.1109/icimtech67074.2025.11265418,34,Berhasil
+Optimizing Aspect-Based Sentiment Analysis Using BERT for Comprehensive Analysis of Indonesian Student Feedback,10.3390/app15010172,35,Berhasil
+"MyBlueBird App Review Sentiment Analysis to Support Transportation Service Industry, Innovation, and Infrastructure",10.1109/icicyta68677.2025.11362537,16,Berhasil
+Multimodal Sentiment Analysis on Platform X Using a Hybrid CNN and IndoBERT Approach with Word2Vec Feature Expansion,10.1109/icicyta68677.2025.11361623,13,Berhasil
+"Comparative Study of CNN, LSTM, and GRU for Sentiment Analysis of Exergame Reviews",10.1109/comnetsat68601.2025.11324587,29,Berhasil
+Comparative Lexicon-Based Sentiment Analysis Towards Indonesian 'Cek Kesehatan Gratis' Program in X,10.1109/ic3ina68387.2025.11325554,22,Berhasil
+Aspect-Based Sentiment Analysis of Indonesian YouTube Comments on Electric and Hybrid Vehicles Using IndoBERT and IndoRoBERTa,10.1109/icdsg67714.2025.11381348,16,Berhasil
+BERT-based Transfer Learning for Two-Class Sentiment Detection in Indonesian X apps Comments,10.1109/icvee66651.2025.11281404,17,Berhasil
+Sentiment Analysis of Indonesian Hashtag #kaburajadulu Using CNN,10.1109/icitcom66635.2025.11265040,20,Berhasil
+Aspect-Based Sentiment Analysis of Beauty Product Reviews in Indonesian,10.1109/icetisi67983.2025.11405934,22,Berhasil
+Analyzing Twitter Sentiment on Stock Using the Bidirectional Encoder Representations (BERT) Based on the Transformer Model,10.1109/it64745.2025.10930290,22,Berhasil
+Analyzing Sentiment Correlation Between Social and Mass Media on Jakarta Air Quality in 2024 Using IndoBERT,10.1109/icodsa67155.2025.11157180,18,Berhasil
+An Evaluation of the Performance Deep Learning Methods for Sentiment Analysis from Imbalanced Data,10.1109/aims66189.2025.11229639,0,Referensi tidak tersedia
+Evaluating Knowledge Distillation for Handling Data Imbalance in IndoBERT Sentiment Analysis for Indonesian Elections,10.1109/aidas67696.2025.11213839,15,Berhasil
+IndoBERT for Multi-Class Sentiment Classification of Student Aspirations: The Role of Stopword Removal and Stemming,10.1109/isemantic67418.2025.11292452,21,Berhasil
+Sentiment Analysis of TikTok User Comments on QRIS Adoption in Indonesia Using IndoBERT,10.1016/j.procs.2025.08.265,66,Berhasil
+Machine Learning Approach to Evaluate Public Perception: Sentiment Analysis of Mobile Government App User Reviews,10.1109/icimcis68501.2025.11326982,17,Berhasil
+Sentiment Analysis on Indonesian-Javanese-English Code-Mixed Texts via Parameter-Efficient Fine-Tuning and Selective Layer Unfreezing,10.1109/icoict66265.2025.11193136,24,Berhasil
+Sentiment Analysis of E-Commerce Reviews on a Post-Caesarean Healing Product Using IndoBERT with Various Imbalanced Data Handling Approaches,10.1109/scored68498.2025.11399194,24,Berhasil
+Integration of Knowledge Graph and BERT for Sentiment Analysis of Indonesian Product Reviews,10.1109/icimtech67074.2025.11265009,27,Berhasil
+Multi Aspect Sentiment Analysis of User Reviews on the Gojek Application on the Google Play Store using the BERT-BiLSTM Method,10.1109/iccai65301.2025.11279581,16,Berhasil
+Comparison of Machine Learning Models for Indonesian Housewifes' Digital Discourse,10.1109/bts-i2c67944.2025.11399412,30,Berhasil
+Sentiment Analysis of Twitter App Reviews from Google Play Store,10.1109/icsintesa68165.2025.11413686,1,Berhasil
+Sentiment Analysis of Indonesian News Texts Using IndoBERT and IndoRoBERTa,10.1109/siml65326.2025.11080939,18,Berhasil
+A Comparative Sentiment Analysis of Public Opinion on Indonesia's National Football Coach Using CRNN and SVM,10.1016/j.procs.2025.09.090,13,Berhasil
+COVID-19 Vaccine News Headline: A Sentiment Analysis with Robustly Optimized BERT Pretraining Approach (RoBERTa),10.62527/joiv.9.6.3652,35,Berhasil
+Sentiment Analysis on Social Media X Related to Emission Mitigation Using IndoBert and Support Vector Machine Hyperparameters,10.1109/icsintesa68165.2025.11413636,24,Berhasil
+Investigating the Fine-Tuning of Large Language Models for Indonesian Sentiment Analysis,10.1109/icsec67360.2025.11298096,17,Berhasil
+IndoBERT and IndoBERT-Lite Models in YouTube Comment Sentiment Analysis to Assess All-Age Viewing Suitability,10.1109/isriti68345.2025.11393372,15,Berhasil
+Flood Disaster Sentiment on Social Media Using IndoBERT and Support Vector Machine,10.1109/tssa68467.2025.11303805,18,Berhasil
+Sentiment Analysis of Public Opinions on the McDonald's Boycott Movement Using CNN and Word2Vec Feature Extraction,10.1109/icodsa67155.2025.11157011,13,Berhasil
+Sentiment-Aware Feature Recommendations for Maternal Mental-Health Apps via IndoBERT and BERTopic on Indonesian TikTok Data,10.1109/icera66156.2025.11087326,28,Berhasil
+AI-Powered Sentiment Analysis and Topic Modeling for E-Commerce Insights,10.1109/icimcis68501.2025.11327112,14,Berhasil
+Analysis of Tourist Perceptions of Islamic Religious Tourism in Java Island Based on TOURQUAL Dimensions Using IndoBERT and ABSA Model,10.1109/comnetsat68601.2025.11324798,14,Berhasil
+Named Entity Recognition on Indonesian Online News Based on Bidirectional LSTM-CRF,10.1109/icera66156.2025.11087367,21,Berhasil
 Real-Time Comment Sentiment Velocity as Early Sales Predictor: IndoBERT-Based Analysis of Indonesian E-Commerce Marketplace Reviews,10.1109/itis67966.2025.11309075,21,Berhasil
+Indonesian User Sentiment on Mobile Legends Bang Bang via Twitter,10.1109/icimcis68501.2025.11326946,14,Berhasil
+An Evaluation of User Sentiment of the Ecosia Application using a Machine Learning Approach,10.1109/icicyta68677.2025.11362643,15,Berhasil
+Aspect-Based Sentiment Analysis in Indonesian Hotel Reviews: Machine Learning versus Large Language Models,10.1109/isemantic67418.2025.11292470,24,Berhasil
+Enhancing Aspect-Based Sentiment Analysis in Student Reviews Using Bidirectional Autoencoder and Index Generator Algorithm,10.18421/tem144-48,40,Berhasil
+AI-Driven Sentiment Analysis of Twitter Data: Public Response to Shell in Indonesia,10.1109/iceeie66203.2025.11251837,13,Berhasil
+A Comparison of Computational Approaches for Sentiment Analysis on Public Opinions About Education in Indonesia,10.1109/iaict65714.2025.11100431,26,Berhasil
+Transformer-Based Sentiment Classification of Indonesian Healthcare Reviews: A Comparative Analysis of mBERT and DistillIndoBERT,10.1109/ice3is66769.2025.11280817,14,Berhasil
+Analyzing User Experience in Indonesian Investment Platforms: a Hybrid Approach Using Sentiment Analysis and BERTopic Modeling,10.1109/iaict65714.2025.11100416,19,Berhasil
+Exploring Deep Learning Pedagogy Through Aibased Sentiment and Emotion Analysis in Vocational Schools,10.1109/icoabcd67551.2025.11470740,54,Berhasil
+Hybrid Transformer-RNN Model for Classification of Indonesian Regional Language,10.1109/iciss66954.2025.11389462,21,Berhasil
+Integrated RoBERTa and Machine Learning for Sentiment and Hoax Detection in Indonesian News,10.1109/cenim67940.2025.11325773,22,Berhasil
+Sentiment Analysis of Electronic Voting on Indonesia Election Using Machine Learning with Deep Learning Approach,10.1109/icoris67789.2025.11295976,15,Berhasil
+Aspect and Emotion Multiclass Classification of Online Loan Application Reviews Using IndoBERT,10.1109/icoabcd67551.2025.11470811,18,Berhasil
+E-Commerce Product Review Analysis Based on Emotion Detection with IndoBERT and Qwen 2.5 Text Generation,10.1109/bts-i2c67944.2025.11399409,8,Berhasil
+"Advancing Multilingual Sentiment Understanding with XGBoost, SVM, and XLM-RoBERTa",10.1007/978-981-97-8043-3_155,12,Berhasil
+Why Dark Nuns Split Audiences: A Sentiment Analysis of Hype vs Disappoinment Using BERT NLP,10.1109/iicaiet67254.2025.11265001,18,Berhasil
+A Comparative Study of Transformer-Based Models for Aspect-Based Sentiment Analysis on Indonesian Hotel Reviews,10.1109/isriti68345.2025.11393430,27,Berhasil
+ESG-IDX: A Framework to Utilize ESG-Related News Sentiment for Indonesia Stock Price Prediction,10.1109/icaicta67604.2025.11335140,16,Berhasil
+A Systematic Literature Review on the Application of BERT-Based Topic Modeling and Aspect-Based Sentiment Analysis in Tourism Review Texts,10.1109/icdsg67714.2025.11381306,40,Berhasil
+Mitigating Technostress in Indonesian Maternity Application: An Evaluation Using the PyABSA Framework for Aspect-Based Sentiment Analysis,10.1109/icodsa67155.2025.11157354,39,Berhasil
+Sentiment Analysis of a Private Mobile Banking Application with DISTILBERT Fine-Tuning,10.1109/conmedia67140.2025.11290622,19,Berhasil
+Data-Driven Destination Intelligence: From Tourist Reviews to Personalized Recommendations with BERT-CNN Sentiment Analysis for Smart Tourism,10.1109/icic68054.2025.11309594,29,Berhasil
+Sentiment Analysis of Beauty Product Reviews on the Female Daily Website Using Naive Bayes and Word2Vec,10.1109/icoailo66760.2025.11155909,24,Berhasil
+Understanding Evolving Sentiment Dynamics in Indonesian Disaster-Related Tweets using IndoBERT and Temporal Analysis,10.1109/icaicta67604.2025.11335108,20,Berhasil
+Mitigating Language Variation Bias in AI-Based Text-to-Speech Systems: A Sociolinguistic Study in Natural Language Processing,10.1109/icoris67789.2025.11296112,22,Berhasil
+Adapting Language Models to Indonesian Local Languages: An Empirical Study of Language Transferability on Zero-Shot Settings,10.1109/amlds63918.2025.11159428,13,Berhasil
+Assessing m-Government Service Quality: A Transformer-Based Sentiment and Topic Modeling Analysis of Indonesia's Police Super App,10.1109/citsm67730.2025.11291473,30,Berhasil
+Performance Comparison of Naive Bayes and Logistic Regression for Sentiment Analysis of YouTube Comments on Indonesia's Education System,10.1109/icast68191.2025.11300032,21,Berhasil
+Sentiment Analysis of Tourism Village Amalgam from Online Review Platform Using Large Language Models,10.1007/978-981-96-6432-0_35,2,Berhasil
+Short-term Stock Price Prediction Using Multi-Modal Event-Driven and AI-Based Analysis,10.1109/icimcis68501.2025.11327440,10,Berhasil
+Optimizing LSTM Models with FastText Feature for Sentiment Analysis of Indonesia's 2024 Regional Elections on X,10.1109/icoict66265.2025.11192910,20,Berhasil
+A Comparative Analysis of Three Transformer Models for Twitter Sentiment: A Case Study of the 'Fufufafa' Account,10.1109/siml65326.2025.11080838,19,Berhasil
+Forecasting the Stock Price of Potential Companies by Utilizing News Sentiment Features with Deep Learning Methods,10.1109/icodsa67155.2025.11157283,17,Berhasil
+Sentiment Analysis on the Level of Adoption of Health Applications for Pregnant Women: Study Case with LDA and SVM,10.1109/icodsa67155.2025.11157393,24,Berhasil
+Every Tweet Counts? Sentiment Analysis of Public Response Toward Indonesia's Free Nutritious Meal Program,10.1109/dsaa65442.2025.11248005,25,Berhasil
+S-Shaped Versus V-Shaped Transfer Functions for Salp Swarm Algorithm in Sentiment Analysis Feature Selection Problem,10.1109/icaisc64594.2025.10959425,49,Berhasil
+"Hybrid Approach of LDA, ROS-NCL, and CNN for Topic Mining in Fintech User Reviews",10.1109/icadeis65852.2025.10933096,21,Berhasil
+Topic and Sentiment Analysis of Maternal Health Applications in Indonesia Using LDA and Random Forest,10.1109/icodsa67155.2025.11157143,29,Berhasil
+Exploring Prompt-Based Classification Using Large Language Models for Indonesian E-Commerce Sentiment Analysis,10.1109/icsintesa68165.2025.11413670,19,Berhasil
+Exploring Youth Perspectives on Environmental Sustainability in Social Media Campaigns Using K-Means Clustering and LDA,10.1109/icocseti63724.2025.11019074,18,Berhasil
+Transformer-based Modeling Approach for Multidimensional Assessment of E-ServQual Sentiment: A Comparative Analysis of Indonesian E-commerce,10.1109/icoict66265.2025.11193061,20,Berhasil
+Predicting Stock Prices in LQ45 Index in Indonesia Stock Exchange Using News Sentiment Analysis and Random Forest Algorithm,10.1109/temscon-aspac65329.2025.11512152,0,Referensi tidak tersedia
+AI-Powered Keyword Extraction and Sentiment Profiling of Food Delivery Reviews using T5,10.1109/icimtech67074.2025.11265599,15,Berhasil
+Multiclass Sentiment Analysis of the Free Nutritious Meal Program on Twitter Using Ensemble Learning,10.1109/icaisd68166.2025.11385537,24,Berhasil
+Sentiment and Social Network Analysis on Public Perception of the Access by KAI Application,10.1109/bts-i2c67944.2025.11399417,26,Berhasil
+A Data-Driven Analysis of Understanding Technostress in Indonesian E-Wallets Using BERTopic,10.1109/icera66156.2025.11087262,31,Berhasil
+Analyzing Student Sentiments and Insights on Generative AI for Independent Learning in Universities,10.47738/jads.v7i1.1083,23,Berhasil
+Ensemble Learning for Stock Price Prediction Using Financial Statements and News Sentiment,10.1109/icodse68111.2025.11351782,13,Berhasil
+Layer wise IndoBERT representation evolution for Indonesian misinformation detection,10.1007/s44163-026-02757-0,82,Berhasil
+A hybrid stacked ensemble learning framework for multilabel text emotion detection,10.1038/s41598-026-38172-9,60,Berhasil
+Novel rule-based negation scope detection with neural integration for Indonesian sentiment analysis,10.1007/s00521-026-12619-6,47,Berhasil
+Fine-tuning language models for social sentiment: insights from startup user feedback,10.11591/ijai.v15.i5.pp4432-4446,35,Berhasil
+Twitter-Based Political Sentiment and Macro-Financial Indicators: A Case Study of Indonesia’s 2024 Presidential Transition,10.3390/jrfm19100763,46,Berhasil
+Toward Culturally-aware Multimodal Sentiment Analysis for Indonesian Social Media: Dataset Construction and Baseline Evaluation,10.22266/ijies2026.0930.49,39,Berhasil
+"Examining Dengue-related Information Diffusion on Indonesian Twitter Through Sentiment-based Network Analysis, Spatial Mapping, and Temporal Dynamics",10.22266/ijies2026.0930.35,39,Berhasil
+ELSA-ABSA: Ensemble LLM Supervision with Adapter-based Fine-tuning for Educational ABSA,10.22266/ijies2026.0930.64,36,Berhasil
+An Adaptive Gated Fusion-based Multimodal Framework for Influential Actor Identification in Dengue Haemorrhagic Fever Information Dissemination on YouTube,10.22266/ijies2026.0930.34,25,Berhasil
+"FOREX PREDICTION IN THE INDONESIAN MARKET USING LARGE LANGUAGE MODEL, SENTIMENT ANALYSIS AND DEEP LEARNING",10.24507/icicel.20.09.933,0,HTTP 404
+Sentence-Level Sentiment Analysis of Indonesian App Reviews Using IndoBERTweet,10.62411/jcta.16240,28,Berhasil
+A HYBRID BERT-BILSTM-ATTENTION MODEL FOR PUBLIC SENTIMENT ANALYSIS ON A NATIONAL SOCIAL INSURANCE PROVIDER IN INDONESIA,10.30598/barekengvol20iss4pp3499-3516,0,HTTP 404
+A Hybrid VADER–IndoBERT Framework for Robust Sentiment Analysis of Long and Ambiguous Indonesian Texts,10.29207/resti.v10i4.7377,30,Berhasil
+Topic Modeling and Sentiment Analysis on News Headlines Using BERTopic and IndoBERT Models,10.5815/ijisa.2026.04.12,23,Berhasil
+IndoHotelABSA: A large-scale aspect-based sentiment analysis dataset of Indonesian hotel reviews for hospitality CRM,10.1016/j.dib.2026.113209,26,Berhasil
+Combining Feature Embedding Based on the BERT Architecture and Random Forest Algorithm to Identify the Handling Section and Risk Priority Level in an ISP Company in Indonesia,10.21512/commit.v20i2.13022,28,Berhasil
+Uncovering Ableism in Large Language Models’ Responses: Hybrid Sentiment and Thematic Analysis Approach for Disability Representation,10.3390/socsci15070470,30,Berhasil
+The Influence of Twitter Sentiment Analysis on Predicting Tuberculosis Cases in Indonesia Using CNN-GRU with Copernicus Air Pollution Data,10.22266/ijies2026.0630.50,29,Berhasil
+Sentiment Classification of Indonesian Marketplace Product Reviews with Long Short-Term Memory and FastText Word Embedding,10.1063/5.0330545,13,Berhasil
+IGAR: Indonesian government applications review for sentiment analysis dataset,10.1016/j.dib.2026.112708,19,Berhasil
+Tourist Sentiment in Bali Before and During COVID-19: A Spatial-Temporal and Thematic Analysis Using Twitter Data,10.1007/s12061-026-09886-0,75,Berhasil
+Language-Similarity-Guided Transfer Fine-Tuning of Pre-trained Transformer Models for Sentiment Analysis Across 12 Indonesian Regional Languages,10.62411/jcta.15975,40,Berhasil
+Quantifying the Impact of Text Preprocessing on IndoBERT Fine-Tuning for Indonesian Informal Culinary Sentiment Analysis,10.62411/jcta.15980,37,Berhasil
+Auditing Silver-standard Lexicon Labels for Indonesian Mental Health Sentiment on Twitter: A Leakage-safe Pipeline with Confidence-aware XAI,10.22266/ijies2026.0531.26,55,Berhasil
+Data-Driven Insights of the Ecotheology Implementation at Islamic Schools in Indonesia using Machine Learning,10.35877/454ri.asci4572,85,Berhasil
+Comparative Evaluation of Automatic Labeling and Modeling Strategies for Indonesian Sentiment Analysis: Methodology and Performance Evaluation,10.26877/asset.v8i3.2862,27,Berhasil
+CroFinBen: A Multilingual Benchmark of Large Language Models Across High- and Low-Resource Languages in Finance,10.1007/s11390-025-5524-7,54,Berhasil
+Framing Indonesia's BRICS bid: a comparative sentiment and narrative analysis between Indonesian and international online news outlets,10.3389/fpos.2026.1801562,24,Berhasil
+Implementation Latent Dirichlet allocation and RoBERTa for topic modelling and sentiment analysis of 2024 presidential election on social media X,10.1063/5.0321884,9,Berhasil
 Classifcation of Social Media Posts X For Mental Health Symptoms Identification Using NLP Techniques and Transformers,10.3844/jcssp.2026.244.259,16,Berhasil
+Low-Code GPT-4 Workflow for Indonesian Sentiment Analysis with Dify,10.1145/3786554.3786574,8,Berhasil
 Public Voices on Skincare: Sentiment Classification of Skintific Moisturizer Using Female Daily Scraped Reviews,10.1109/iaict71158.2026.11620841,14,Berhasil
-Sentiment Analysis of Indonesian Family Drama Films on X Platform Using IndoBERT,10.1109/icoeins69996.2026.11605866,20,Berhasil
+Enhancing Efficiency and Transparency in Transformer-Based Emotion Classification for Indonesian Tweets,10.1109/icoict71118.2026.11664832,23,Berhasil
 Sentiment Analysis of Generative AI Usage in Indonesia using LSTM and BERT Models,10.1109/iccraids67816.2026.11519758,23,Berhasil
-Sentiment Analysis on Tourism Villages with Sustainable Tourism Concept Based on Reviews on Google Maps using EMC-GCN and CNN-LSTM,10.1109/icosdia70683.2026.11689901,17,Berhasil
-Augmented Reality Sentiment Analysis on Smart Digital Translation Services,10.1109/iciss71466.2026.11715433,11,Berhasil
+Architectural Enhancement of BERT-base-uncased Model for Cross-Lingual Sentiment Analysis on Indonesian Reviews,10.1109/icoris71889.2026.11768319,18,Berhasil
+"Sentiment Classification of Indonesian Google Play Reviews: A Hybrid Evaluation of Random Forest, CNN, and IndoBERT",10.1109/icoris71889.2026.11768280,15,Berhasil
+Deep Learning Approaches for Aspect-Based Sentiment Analysis on Indonesian E-Commerce Product Reviews,10.1109/icimtech202671078.2026.11699003,21,Berhasil
+Fine-Grained Aspect-Based Sentiment Analysis on Indonesian E-Commerce Reviews Using Multi-Task Learning with Pretrained Transformer Models,10.1109/siml69834.2026.11621828,19,Berhasil
+Sentiment analysis on cryptocurrency in a Muslim-majority country: Evidence from Indonesian social media,10.21511/imfi.23(2).2026.20,46,Berhasil
+Sentiment Analysis Meets Auto Shows: Evaluating Transformer Models on Post-GIIAS 2025 Indonesian EV Discussions,10.1109/iccraids67816.2026.11519667,19,Berhasil
+Leveraging Fine-tuned IndoBERT and Zero-shot GPT-4o for Mental Health Monitoring from Indonesian Tweets,10.1109/icoict71118.2026.11664761,20,Berhasil
+CNN-LSTM Architecture for Multi-Task Sentiment and Emotion Classification on Large-Scale Indonesian TikTok Application Reviews,10.21512/commit.v20i1.13876,31,Berhasil
+Integrating IndoBERT and CNN-LSTM with DeepSHAP for Explainable ESG Aspect-Based Sentiment Analysis in the Hotel Industry,10.1109/iciss71466.2026.11715085,28,Berhasil
+Sentiment Analysis of Indonesian Family Drama Films on X Platform Using IndoBERT,10.1109/icoeins69996.2026.11605866,20,Berhasil
+IndoBERT-Lite vs. XLM-RoBERTa for Indonesian E-commerce Sentiment Classification,10.1109/aims71270.2026.11712573,21,Berhasil
+A Noise-Aware IndoBERT Framework for Sentiment Analysis of Indonesian Electric Vehicle Discussions from YouTube Comments,10.1109/icitcom70739.2026.11714411,28,Berhasil
+Sentiment Analysis of Manchester United's 2024/2025 Season Performance on Platform X Using IndoBERT,10.1109/icoeins69996.2026.11605470,15,Berhasil
+Explainability-Driven Analysis of Transformer Ensemble Calibration Failure in Indonesian Social Media Sentiment Analysis,10.1109/icimtech202671078.2026.11698984,28,Berhasil
+Prototype Design of Wheelchair Accessibility Information System in Jakarta Tourism Using BERT-Based Sentiment Analysis,10.1109/icoris71889.2026.11768565,18,Berhasil
+Comparison of IndoBERT and XLM-RoBERTa Performance in E-Commerce Product Review Sentiment Classification,10.1109/icadeis71120.2026.11644564,21,Berhasil
+"Comparative Sentiment Analysis of BPJS KRIS Using TF-IDF, FastText, and BERT with Naive Bayes and Class Balancing",10.1109/icoris71889.2026.11768287,31,Berhasil
+Sentiment Analysis of Indonesian Political News using IndoBERT,10.1109/iciss71466.2026.11715440,33,Berhasil
+Benchmarking Aspect-Based Sentiment Analysis on Indonesian Mobile JKN Reviews using Transformer Models,10.1109/ies71033.2026.11702744,18,Berhasil
 Aspect-Based Sentiment Analysis of Public Opinion on the Free Nutritious Meal Program on Platform X Using Indobert and Twitter-XLM-ROBERTa,10.1109/icodsa71861.2026.11754828,20,Berhasil
-"Aspect-Based Sentiment Analysis of Global, National, and Local Coffee Consumer Perceptions on Google Reviews Using a Python Model",10.1109/siml69834.2026.11621279,19,Berhasil
+Efficiency Comparison of LoRA and QLoRA for Indonesian Sentiment Analysis Using IndoBERT,10.1109/icoict71118.2026.11664776,25,Berhasil
+Sentiment Analysis and Topic Modelling in Indonesian Crypto Application,10.1109/isiber68248.2026.11470536,29,Berhasil
+Emotion Recognition from Textual Data in Indonesian Language Using IndoBERT,10.1109/isemantic71495.2026.11742585,24,Berhasil
+Multi-Task Transformer-Based Aspect Sentiment Analysis for Indonesian Energy and Mining Discourse,10.1109/iccraids67816.2026.11519740,33,Berhasil
+Feature Analysis of Tokenizers in Multi-Category Text Classification,10.1109/icera72709.2026.11666761,13,Berhasil
+IndoFinBERT: Empirical Benchmarking of Domain-Adapted BERT and Multilingual Models for Indonesian Financial Sentiment Classification,10.1109/icoris71889.2026.11768358,16,Berhasil
+IndoBERT Embeddings vs. Fine-Tuning: An Optimized Approach for Sentiment Analysis of Indonesian Public Service Reviews,10.1109/iccraids67816.2026.11519745,16,Berhasil
+Fine-Tuning Hybrid Deep Learning for Sentiment Analysis of Indonesian Product Reviews,10.21512/commit.v20i1.13838,35,Berhasil
+A Comparative Evaluation of IndoBERT Variants for Indonesian Face-Wash Review Sentiment Classification,10.1109/icosdia70683.2026.11690455,24,Berhasil
 Sentiment analysis model development with knowledge enrichment based on dictionary using Dictabsa method and KBBI on Indonesian texts,10.1016/j.procs.2026.07.144,20,Berhasil
+Aspect-Based Sentiment Analysis of Hospitality App Reviews Using LDA Alpha-Eta Tuning and IndoBERT,10.1109/icimtech202671078.2026.11699044,21,Berhasil
+Aspect-Based Sentiment Analysis of Indonesian Internet Service Provider Reviews Using Fine-Tuned IndoBERT and Clause Segmentation,10.1109/ies71033.2026.11702659,19,Berhasil
+Hybrid IndoBERT-LLaMA for Aspect-based Sentiment Analysis of Indonesian Mobile Banking Reviews,10.1109/iccmc69250.2026.11624719,14,Berhasil
+Sentiment Analysis on the Issue of the Mastermind Behind the August 2025 Riots on YouTube Using Deep Learning and DemoLytics,10.1109/icitcom70739.2026.11714329,19,Berhasil
+Aspect-Based Sentiment Classification of Education Platform Reviews Using Long Short-Term Memory,10.1109/icimtech202671078.2026.11699026,17,Berhasil
+Comparing Classical and Transformer Models for Indonesian Matcha Cafe Review Sentiment,10.1109/icimtech202671078.2026.11699063,39,Berhasil
+Gemini 1.5 and IndoBERT Integration for Sentiment-Based Daily Prayer Notifications,10.1109/citsm71915.2026.11769352,35,Berhasil
+Sentiment Analysis of Super App Polri Reviews Using a Hybrid CNN-BiLSTM Model,10.1109/siml69834.2026.11621278,39,Berhasil
+Transformer-Based ABSA for Sentiment Prediction on Indonesia's Economic Policy Discourse Using Youtube Data,10.1109/isiber68248.2026.11470009,17,Berhasil
+Sentiment Analysis in Indonesian on Twitter Using BERT Models with Lexicon-Based Preprocessing,10.1109/isiber68248.2026.11470019,21,Berhasil
+"SIEmo-LSTM: Multimodal Fusion of Text, Unicode Emoji, and ASCII Emoticons for Indonesian Sentiment Analysis",10.48084/etasr.17398,26,Berhasil
+Sentiment Analysis on Tourism Villages with Sustainable Tourism Concept Based on Reviews on Google Maps using EMC-GCN and CNN-LSTM,10.1109/icosdia70683.2026.11689901,17,Berhasil
+Adaptive Multi-Oracle Active Learning using IndoBERT Representations for Efficient Indonesian Sentiment Classification,10.1109/icera72709.2026.11666714,19,Berhasil
+Augmented Reality Sentiment Analysis on Smart Digital Translation Services,10.1109/iciss71466.2026.11715433,11,Berhasil
+AI-Driven Sentiment Analysis for Technology Acceptance of Google AI VEO 3,10.1109/iccit70127.2026.11748954,31,Berhasil
+Understanding Indonesian Public Perception of Generative AI Through Semi-Supervised IndoBERT-Based Sentiment Analysis,10.1109/icimtech202671078.2026.11699014,23,Berhasil
+Comparing IndoBERT and Support Vector Machine for Sentiment Analysis of Healthcare-Related Conversations on X in Indonesia,10.1109/icoeins69996.2026.11605843,18,Berhasil
+Sentiment Analysis of TikTok Comments Using Fine-Tuned IndoBERT for Indonesian Brand Perception,10.1109/ictiia70925.2026.11716835,28,Berhasil
+Comparative Evaluation of IndoBERT and Exaone 4.0 for Multi-Task Indonesian NLU,10.1109/siml69834.2026.11621373,20,Berhasil
+ABSA-MiniIndoBERT: Distilled Version of IndoBERT-lite using MiniALBERT Knowledge Distillation for Efficient Indonesian ABSA,10.1109/iciss71466.2026.11715363,22,Berhasil
+Public Opinion Analysis on Indonesia's Joining the Peace Council (BoP) Amidst the Escalation of the US-Israel and Iran Conflicts with Fine-Tuning IndoBert,10.1109/icoris71889.2026.11768767,3,Berhasil
+"RNN-based stock price forecasting through the integration of technical indicators, fundamental data, and news sentiment analysis",10.1016/j.procs.2026.07.157,21,Berhasil
+User Review-Based Knowledge Discovery Model Using Knowledge Graph to Support Proactive Decision-Making in Digital Banking: A Case Study of Bank XYZ,10.1109/icera72709.2026.11666594,22,Berhasil
+News Sentiment Analysis on Indonesian Sectoral Indices using IndoBERT Transformers Model,10.1109/icoeins69996.2026.11605863,15,Berhasil
+Sentiment Analysis of BNC Digital's Neobank App Reviews Using IndoBERT,10.1109/eeccis68982.2026.11750680,24,Berhasil
+Feature Extraction Analysis for Indonesian Cross-Domain Sentiment Analysis,10.1109/icera72709.2026.11666735,21,Berhasil
+Stacking Transformer Architectures for Robust Sentiment Analysis of Indonesian Financial Slang,10.1109/icoris71889.2026.11768916,22,Berhasil
+A Scalable NLP-Driven Information System for Multi-Platform Sentiment and Topic Analysis of Indonesian Coffee Brand Reviews,10.18280/isi.310221,31,Berhasil
+Enhancing Indonesian Sentiment Analysis via LLM Driven Sarcasm Detection and Ensemble Learning,10.1109/icadeis71120.2026.11644570,16,Berhasil
+A Transformer-Based Sentiment and Topic Analysis of Public Perception on Pertamina Gas Station Services,10.1109/it67293.2026.11435791,13,Berhasil
+Sentiment Analysis of Access by KAI User Reviews Using Machine Learning and Transformer-Based Models,10.1109/isiber68248.2026.11470537,19,Berhasil
+Quantization Effects on Explainability in Indonesian Transformer-Based Sentiment Analysis,10.1016/j.procs.2026.08.328,26,Berhasil
+Fine Tuning IndoBERT for Sentiment and Emotion Classification on Indonesian E-Commerce Reviews,10.1109/icodsa71861.2026.11754746,14,Berhasil
+IndoBERT-SupCon: A Supervised Contrastive Learning Model for Analyzing Public Perception on Halal Tourism,10.47738/jads.v7i1.1045,47,Berhasil
+Convolutional Enhancement of Indobert for Sentiment Analysis in E-Commerce Reviews,10.1109/icodsa71861.2026.11754701,24,Berhasil
+Modeling Investor Sentiment Dynamics in the Indonesian Capital Market Using IndoBERT-Based Natural Language Processing,10.1109/icosdia70683.2026.11690431,22,Berhasil
+Attention-Enhanced Multi-Output LSTM for Multi-Aspect Sentiment Understanding in Indonesian Fashion Marketplace,10.1109/icvee71133.2026.11766515,23,Berhasil
+Sentiment Analysis of Public Opinion Toward Rupiah Depreciation Against the US Dollar,10.1109/icodsa71861.2026.11754707,23,Berhasil
+Supervisory Technology for Digital Payments Based on Sentiment Analysis Using the IndoBERT-BiGRU Method,10.1109/iehns68708.2026.11606723,13,Berhasil
+Comparative Study of LLMs and BERT for Informal Indonesian TikTok Sentiment Analysis,10.1109/icetsis68266.2026.11549346,18,Berhasil
+AR Aspects-Based User Sentiment Analysis on Google Translate,10.1109/icadaai64945.2026.11679181,19,Berhasil
+Comparative Analysis of Hyperparameter Optimization Techniques for IndoBERT in Indonesian Sarcasm Detection,10.1109/icwt71445.2026.11751564,15,Berhasil
+Sentiment Analysis for Depression Detection in X Users Using a CNN-GRU Model with FastText Feature Expansion,10.1109/iaict71158.2026.11620732,21,Berhasil
 Mapping Customer Satisfaction in E-Commerce Reviews Using Sentiment Analysis and Topic Modeling: Evidence from Shopee Indonesia,10.1109/icera72709.2026.11666744,17,Berhasil
+Dynamic topic modeling for aspect categorization in aspect-based sentiment analysis using BERTopic on hotel reviews,10.1016/j.procs.2026.07.119,19,Berhasil
+A Comparative Social Media Sentiment Analysis of Indonesia's Free Nutritious Meal Program (MBG),10.1109/isiber68248.2026.11469858,19,Berhasil
+"Aspect-Based Sentiment Analysis of Global, National, and Local Coffee Consumer Perceptions on Google Reviews Using a Python Model",10.1109/siml69834.2026.11621279,19,Berhasil
+A Lightweight BiLSTM-CRF for Weakly Supervised Aspect Extraction on Access by KAI Reviews,10.1109/isemantic71495.2026.11742713,19,Berhasil
+Sentiment Analysis of Telkom University Social Media Comments Using GPT-4 Models,10.1109/icodsa71861.2026.11754811,23,Berhasil
+Data Mining: Correlation Analysis of Indonesian Political News Sentiment to Gold Price,10.1109/icadeis71120.2026.11644489,21,Berhasil
+Evaluating the Robustness of Multilingual Transformer Models on Low-Resource Language Under Real-World Noisy Text Conditions,10.1109/icosdia70683.2026.11690457,29,Berhasil
+Confidence-Based Pseudo-Labeling IndoBERT for Aspect-Based Sentiment Analysis of Indonesian Fashion Reviews,10.1109/icvee71133.2026.11766520,18,Berhasil
+Pseudo-Label Distillation for Indonesian YouTube Sentiment Analysis under Limited Annotation,10.1109/icoris71889.2026.11768872,21,Berhasil
+Multivariate Air Pollutant Forecasting in Jakarta using Hybrid LSTM-GRU and Sentiment Analysis,10.1109/siml69834.2026.11621659,19,Berhasil
+Enhanced Sentiment Classification on Large-Scale Indonesian Product Reviews: Beyond Traditional N-Gram Approaches,10.1109/aims71270.2026.11712863,15,Berhasil
+Cross-Platform Sentiment Analysis of Public Opinion on Plastic Waste Management in Bali Using ML Models,10.1109/icmlas67792.2026.11483860,16,Berhasil
 Hygiene-Related Public Sentiment toward Indonesia's Makan Bergizi Gratis (MBG) Program: A Diagnostic Study of Transformer Behavior Under Extreme Class Imbalance,10.1109/siml69834.2026.11621142,21,Berhasil
+Comparative Performance Analysis of Sentiment-Based and Baseline LSTM for Forecasting Indonesian Banking Stocks,10.1109/iciss71466.2026.11715314,16,Berhasil
+Analysis of Indonesia's New Cooperative Program (Koperasi Merah Putih) on Multi-Platform Social Media Using Transformer Based Deep Learning,10.1109/icoict71118.2026.11664837,28,Berhasil
+Cross-Platform Sentiment Analysis of Indonesia's LPDP Scholarship Policies: A Comparative Study Using IndoRoBERTa,10.1109/iaict71158.2026.11620760,23,Berhasil
+Integrated Sentiment Analysis and Demand Forecasting for Public Service Evaluation,10.1109/icosdia70683.2026.11689903,17,Berhasil
+IndoBERT-Based Sentiment Analysis of Indonesia-US Data Transfer Policy Using XGBoost and SGDClassifier,10.1109/icadeis71120.2026.11644569,26,Berhasil
+LLM-Assisted Sentiment Analysis for Indonesia's Coretax Policy: A Knowledge Distillation and Human-in-the-Loop Approach,10.1109/isitia71267.2026.11642190,38,Berhasil
+A National Sentiment Analysis of Social Media Discourse on Indonesia's Digital Rupiah: Navigating Algorithmic Spam Using Fine-Tuned IndoBERT,10.1109/icadeis71120.2026.11644508,19,Berhasil
+Public Sentiment of Indonesian Society Toward the Coretax Application,10.1109/atigb70203.2026.11628313,12,Berhasil
+A VADER-Assisted Semi-Supervised Learning Approach Using mBERT for TikTok Review Sentiment Analysis,10.1109/siml69834.2026.11621076,17,Berhasil
+Mapping Digital Public Opinion on Prabowo Subianto’s UN Speech: A Computational Analysis of Sentiment and Political Discourse,10.1109/ectidamtncon67592.2026.11459819,16,Berhasil
+Human-Centric Analysis of Q-Commerce App Reviews Using Sentiment Analysis and Topic Modeling,10.1109/icimtech202671078.2026.11698973,17,Berhasil
+Exploring Indonesian e-wallet usage and category classification in social media using geocoding through X analysis,10.1080/17489725.2025.2595182,34,Berhasil
+A Hybrid Machine Learning Model for Sentiment Analysis and Text Classification of QRIS User Reviews: A UTAUT 3-Based Dimensional Analysis,10.1109/isiber68248.2026.11470505,17,Berhasil
+Exploring Public Sentiment on Welfare Programs in Indonesia Using BERT-Based Analysis,10.1088/1755-1315/1607/1/012022,14,Berhasil
+"Cognitive, discursive mechanisms of digital democracy in Indonesia: from sentiment to ideology",10.3389/fpos.2026.1721896,73,Berhasil
+Efficient Transformer Models via Language-Aware Frequency-Based Vocabulary Pruning,10.1109/access.2026.3679735,41,Berhasil
+Multilingual Structured Sentiment Analysis for Environmental Sustainability,10.63317/4jdnsugtypgu,39,Berhasil
+Pragmatic multifunctionality of Indonesian swearing in google play app reviews: a mixed-method corpus study,10.3389/flang.2026.1879834,47,Berhasil
+Sentiment-aware NLP in reflective writing: toward fair and adaptive dashboards for Indonesian project-based learning,10.1080/10494820.2026.2624678,30,Berhasil
+An Information System for Food Quality Assessment in Indonesia's Free Nutritious Meal Program,10.1109/iciss71466.2026.11715255,15,Berhasil
